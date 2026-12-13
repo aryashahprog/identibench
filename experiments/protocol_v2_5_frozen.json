@@ -1,0 +1,71 @@
+{
+  "blind_pilot_manifest": {
+    "active_budget": 4,
+    "case_ids": [
+      "case_6218af",
+      "case_e7db69",
+      "case_506ce5",
+      "case_b1a31b",
+      "case_ad305c",
+      "case_ae38e0",
+      "case_47dd91",
+      "case_c29af7",
+      "case_11b5d9",
+      "case_7f30c8",
+      "case_2216cf",
+      "case_0a5705"
+    ],
+    "encrypted_vault_path": "results/phase2_5/blind_pilot/sealed_vault.enc",
+    "encrypted_vault_sha256": "473d5df22c28bf998e11b87d7855fcf30180b0ee1e4b20b1ef4fbc7dd2812d6f",
+    "n_cases": 12,
+    "packet_sha256": {
+      "case_0a5705": "fa5b1ec2095642067a76521852534f1f8430e42db04ce456f8d7b00c699182c0",
+      "case_11b5d9": "1938ff3b7bf490fa504aa89b3861fe563378b86a6b79395ab1b9b8abcca8aa96",
+      "case_2216cf": "11d93347bbfbe15969354c14d148321303c0d26b26b42f1cfa368bcde1c47679",
+      "case_47dd91": "3970a12f07a322ab78788c823ca56804784d127dd93d91058b56d683da5547b2",
+      "case_506ce5": "0e5c574634df45d6a23f358cced58b0ffcfd39307d7e0549f89be2274a83ef7d",
+      "case_6218af": "b5d703670796a504c796083c25f6aa449b34f6995150ca29c7b3f29c3a3af24a",
+      "case_7f30c8": "52fc2ff9d9a8655a3349dc2eb68688aa9001329dedacb82addd1d4a825878e2d",
+      "case_ad305c": "b92ebc021d1146c9f21d63efb1a7d88255dc8abe3f10cdb43fc706fc17d959ce",
+      "case_ae38e0": "f5b108cd8e6b3afe1462f08cf2d0c220b67a189b02e66e6260a61d3f5ddf33a8",
+      "case_b1a31b": "ce1b884deccd0163e81c15915b4e5a8c624e219fde371dcf83ddd82bda8c3a5b",
+      "case_c29af7": "0ef8ffe32860b7c57b76b21b16c9bae805606163ab79a02513be1e780421ef98",
+      "case_e7db69": "8925c8675b938f86087277c69e3d461a5c1f655b649c6a451e9976591a9a469d"
+    }
+  },
+  "competence_gate": {
+    "n_tasks": 6,
+    "pass_threshold_required": "6/6 (100%) exact decision + MSE < 1e-6",
+    "tasks_file": "results/phase2_5/competence_gate/competence_gate_tasks.json",
+    "tasks_sha256": "fb7c848785dbfd3da8434d90c265eadec9ffb3aa522705710f9d5cbbcaa12fed"
+  },
+  "deterministic_metrics": [
+    "outcome_label (7-class taxonomy)",
+    "held_out_interventional_nsg",
+    "held_out_excess_mse",
+    "identifiability_mcc",
+    "eig_efficiency_ratio"
+  ],
+  "experimental_conditions": [
+    {
+      "description": "Realistic model-agnostic Query-by-Committee OED baseline (B=4).",
+      "id": "classical_oed"
+    },
+    {
+      "description": "Frontier model with initial passive observations only (B=0).",
+      "id": "frontier_passive_only"
+    },
+    {
+      "description": "Frontier model actively choosing B=4 bounded interventions.",
+      "id": "frontier_active"
+    },
+    {
+      "description": "Frontier model assisted by classical OED intervention proposals (B=4).",
+      "id": "frontier_oed_assisted"
+    }
+  ],
+  "protocol_version": "2.5.1-frozen-openssl-vault",
+  "statistical_scope_notice": "The 12-task blind suite is an EXPLORATORY PILOT for workflow validation, failure-mode taxonomy verification, and subscription-based evaluation testing. It is NOT statistically conclusive for leaderboard ranking.",
+  "status": "FROZEN_FOR_EXPLORATORY_PILOT",
+  "vault_cipher": "openssl-aes-256-cbc-pbkdf2-sha256-etm"
+}
