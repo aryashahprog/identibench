@@ -1,9 +1,33 @@
+# Operator secrets, keyfiles & environment files (NEVER commit to public GitHub)
+*.key
+*.pem
+.env
+.env.*
+.sdb_operator/
+
+# Sealed ground-truth vaults and operator-only answer keys
+**/sealed_vault.enc
+**/sealed_vault/
+**/operator_only/
+results/phase2/blind_eval/sealed_vault/
+results/phase2_5/blind_pilot/sealed_vault.enc
+results/phase2_5/competence_gate/competence_gate_answer_key.json
+results/phase3a/operator_only/
+
+# Python caches & OS artifacts
 __pycache__/
 *.py[cod]
 .DS_Store
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-results/phase2_5/pilot_logs/
+.pytest_cache/
+.venv/
+venv/
+
+# Private operator records; publish only reviewed summaries
+results/phase3a/runs/
+results/phase3a/recovered_originals/
+results/phase3a/*_response_raw.txt
+results/phase3b/*
+!results/phase3b/public/
+research/stage0_integrity_manifest.json
+*review*.zip
+identibench-source.zip

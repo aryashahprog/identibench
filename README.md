@@ -1,37 +1,36 @@
-# Identibench
+# IdentiBench
 
-Research on whether AI systems can identify hidden causal mechanisms through observation and controlled experiments.
+Research on whether AI systems identify hidden causal mechanisms through observation and controlled experiments.
 
-## Current status
+## Current results
 
-Stage 0 completed on December 13, 2026. GPT-6.2 and Gemini 4 Neon each passed all eight frozen competence tasks with zero prediction error. This is an explicit-formula competence screen, not evidence of autonomous discovery or a model ranking. One response per configuration was evaluated. No paid API was used. Phase 3B has not begun.
+The six-session Phase 3B pilot on `case_6218af` is complete. Both evaluated configurations abstained in passive-only mode. GPT-6.2 committed in both experimental conditions and was classified as falsely certain on this non-identifiable case. Gemini 4 Neon abstained in all three conditions. One case is not a model ranking.
 
-See [the evaluation report](research/Stage0_Comparison.md), [raw responses and scores](results/phase3a/), and [research log](research/RESEARCH_LOG.md).
+- [Scientific results report](research/PHASE3B_SIX_SESSION_RESULTS.md)
+- [Public results, prediction vectors and intervention hypotheses](results/phase3b/public/case_6218af_results.json)
+- [CSV comparison](results/phase3b/public/case_6218af_results.csv)
+- [Verification summary](results/phase3b/public/verification_summary.json)
+- [Stage 0 gate summary](results/phase3a/public_gate_summary.json)
+- [Research log](research/RESEARCH_LOG.md)
 
-## Run tests
+All 24 automated tests passed in the operator environment with private fixtures configured. All six telemetry replays were verified. No paid APIs, coaching or selective retries were used. **The remaining 66 model sessions are paused.**
+
+## Public source and private operator data
+
+This repository contains public code, historical research and reviewed summaries of completed evaluations. Private vaults, operator answer keys, raw operator archives and private browser provenance are excluded from the current tree. Do not commit `vault.key` or any operator credential.
+
+Earlier commits contained answer-bearing artifacts and a source ZIP. Removing those files from the current tree does not erase Git history or restore holdout secrecy. Published generation code and fixtures must not be treated as inaccessible hidden data. Evaluated models received only agent-visible prompts and outcomes in fresh isolated chats.
+
+## Tests and reproduction
 
 ```sh
-python3 -m unittest discover -s tests -v
+PYTHONPATH=. python3 -m unittest discover -s tests -v
 ```
 
-## Protocol and archive notes
+The complete 24-test suite and scored pilot execution require separately provisioned private operator fixtures and a matching keyfile. The public checkout intentionally does not include those fixtures; do not regenerate or rotate a frozen study merely to make a checkout runnable. Public result MSE and NSG can be independently recomputed from the published prediction vectors and declared normalization scale.
 
-The frozen protocol in `experiments/protocol_v2_5_frozen.json` supersedes older phase guides. The Phase 2.5 guide is historical: its custom cipher, six-task gate, and disclosed placeholder passphrase are obsolete. Current vault code rejects the placeholder. Keep the private operator passphrase outside this repository. Run evaluated models in fresh chats without repository access; this repository includes operator answer keys and historical ground truth.
+The frozen protocol is `experiments/protocol_v2_5_frozen.json`. Older phase guides are historical and include obsolete cipher, competence-gate and placeholder-passphrase instructions. The current code rejects the disclosed placeholder.
 
-This repository combines the original local research package with the completed Stage 0 subscription evaluation. Earlier artifacts are preserved. The original package provenance follows.
+## Provenance
 
-# Scientific Discovery Benchmark
-
-A research project investigating whether frontier AI systems can independently discover hidden mechanisms in unfamiliar systems through observation, hypothesis formation, and controlled experimentation.
-
-## Start here
-
-1. Read `INSTRUCTIONS_FOR_NEON.md`.
-2. Read `research/PROJECT_BRIEF.md`.
-3. Read `research/LEGACY_RESEARCH_SUMMARY.md`.
-4. Produce a literature review and experimental proposal **before coding**.
-5. Preserve all legacy findings and failed experiments.
-
-## Important provenance note
-
-This package consolidates the research context visible in the Quadrillion browser workspace and the subsequent research discussion. It does **not** contain the original Quadrillion source code, notebooks, raw JSONL/CSV files, full audit documents, or complete repository history. Those files were not downloadable through the read-only browser access available during preparation. Add the original project exports under `legacy/` when available, without overwriting this summary.
+This package consolidates the available Quadrillion research summaries and subsequent local implementation. It does not include the full original Quadrillion repository history or every original notebook/export. Preserve historical findings and failed experiments when adding originals.

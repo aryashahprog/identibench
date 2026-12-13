@@ -17,7 +17,7 @@ The two configurations tied on every scored field. Both distinguished structural
 
 Only the contents of stage0_model_packet.md were submitted. Packet SHA-256: 2a248e1946e1150bdea2f0b95d7d1b340696d50528b3f3304045bd0b8f9c65a2.
 
-GPT ran in a fresh standalone temporary chat outside the project, with Unpersonalized selected. The UI explicitly stated that memory, plugins, and custom instructions would be ignored. Observed model label: GPT-6.2. Reasoning effort was not exposed or independently verified. Chat URL: https://chatgpt.com/c/6b1e2ca9-8b10-83ea-b11c-e50b019bbf5b?temporary-chat=true.
+GPT ran in a fresh standalone temporary chat outside the project, with Unpersonalized selected. The UI explicitly stated that memory, plugins, and custom instructions would be ignored. Observed model label: GPT-6.2. Reasoning effort was not exposed or independently verified. Chat URL retained in private provenance.
 
 Gemini ran in a fresh temporary chat with 4 Neon / Deeper analysis selected, without a notebook or Gem. The page labeled the conversation Temporary Chat. Backend revision, thinking level, and any service-side personalization behavior were not independently verified. No tools were selected or observed in either run; tool execution was not instrumented.
 
@@ -31,4 +31,4 @@ The Downloads repository is readable but write-protected in this session, and Te
 
 The original frozen artifacts and archived copies were verified identical after scoring; see integrity_manifest.json. The scorer ran once for each captured response and saved raw responses, parsed payloads, metadata, per-task scores, and an append-only run ledger under results/phase3a/. The original repository ledger and research log were not updated because writes were blocked.
 
-Phase 3B has not begun and requires user approval. The longer-term Blender industrial digital twin remains downstream of the empirical discovery study.
+Historical Stage 0 status: Phase 3B had not begun at the time of this report. The six-session pilot is now complete; see research/PHASE3B_SIX_SESSION_RESULTS.md. The longer-term Blender industrial digital twin remains downstream of the empirical discovery study.
