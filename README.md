@@ -6,15 +6,7 @@ Research on whether AI systems can identify hidden causal mechanisms through obs
 
 Stage 0 completed on December 13, 2026. GPT-6.2 and Gemini 4 Neon each passed all eight frozen competence tasks with zero prediction error. This is an explicit-formula competence screen, not evidence of autonomous discovery or a model ranking. One response per configuration was evaluated. No paid API was used. Phase 3B has not begun.
 
-See [the evaluation report](Stage0_Comparison.md), raw responses and scores in the source archive, and research log in the source archive.
-
-## Source package
-
-The complete 103-file project is preserved in `identibench-source.zip`, including code, tests, historical results, frozen protocol, raw responses, and scored runs. Extract it into a working directory before running commands. The README inside the archive links to the extracted directory tree.
-
-```sh
-python3 -m zipfile -e identibench-source.zip .
-```
+See [the evaluation report](research/Stage0_Comparison.md), [raw responses and scores](results/phase3a/), and [research log](research/RESEARCH_LOG.md).
 
 ## Run tests
 
