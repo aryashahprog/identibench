@@ -1,0 +1,3557 @@
+{
+  "environment_family": "feedback_vs_exogenous_f3",
+  "equipment_id": "unit_closed_loop_03",
+  "n_steps": 122,
+  "schema_version": "1.0.0",
+  "task_id": "f3_id_pair_000_s101",
+  "timeline": [
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.7467992689654603,
+          "v2": -2.9232564904240803
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 1
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 1.0,
+          "unit": "actuator_units",
+          "value": 2.7467992689654603
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 1.0,
+          "unit": "sensor_units",
+          "value": -2.9232564904240803
+        }
+      ],
+      "step": 1
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -4.653949305317807,
+          "v2": 4.2400599825936
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 2
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 2.0,
+          "unit": "actuator_units",
+          "value": -4.653949305317807
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 2.0,
+          "unit": "sensor_units",
+          "value": 4.2400599825936
+        }
+      ],
+      "step": 2
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.0427993852190565,
+          "v2": -1.5088610430559148
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 3
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 3.0,
+          "unit": "actuator_units",
+          "value": 1.0427993852190565
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 3.0,
+          "unit": "sensor_units",
+          "value": -1.5088610430559148
+        }
+      ],
+      "step": 3
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -3.334200408883054,
+          "v2": 3.7262190987459376
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 4
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 4.0,
+          "unit": "actuator_units",
+          "value": -3.334200408883054
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 4.0,
+          "unit": "sensor_units",
+          "value": 3.7262190987459376
+        }
+      ],
+      "step": 4
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.05156190540062013,
+          "v2": -0.1134496746104825
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 5
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 5.0,
+          "unit": "actuator_units",
+          "value": 0.05156190540062013
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 5.0,
+          "unit": "sensor_units",
+          "value": -0.1134496746104825
+        }
+      ],
+      "step": 5
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.6114181516430767,
+          "v2": 0.9217103697383745
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 6
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 6.0,
+          "unit": "actuator_units",
+          "value": -0.6114181516430767
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 6.0,
+          "unit": "sensor_units",
+          "value": 0.9217103697383745
+        }
+      ],
+      "step": 6
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.6013380646213078,
+          "v2": -1.7083200624648627
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 7
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 7.0,
+          "unit": "actuator_units",
+          "value": 1.6013380646213078
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 7.0,
+          "unit": "sensor_units",
+          "value": -1.7083200624648627
+        }
+      ],
+      "step": 7
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.6231946093259894,
+          "v2": 2.1586069537025665
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 8
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 8.0,
+          "unit": "actuator_units",
+          "value": -0.6231946093259894
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 8.0,
+          "unit": "sensor_units",
+          "value": 2.1586069537025665
+        }
+      ],
+      "step": 8
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.2139760838842486,
+          "v2": 1.3821346985479002
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 9
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 9.0,
+          "unit": "actuator_units",
+          "value": -1.2139760838842486
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 9.0,
+          "unit": "sensor_units",
+          "value": 1.3821346985479002
+        }
+      ],
+      "step": 9
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.14787949747202772,
+          "v2": -2.0397274012216386
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 10
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 10.0,
+          "unit": "actuator_units",
+          "value": 0.14787949747202772
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 10.0,
+          "unit": "sensor_units",
+          "value": -2.0397274012216386
+        }
+      ],
+      "step": 10
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -2.4993983112351272,
+          "v2": 2.8872364645351762
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 11
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 11.0,
+          "unit": "actuator_units",
+          "value": -2.4993983112351272
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 11.0,
+          "unit": "sensor_units",
+          "value": 2.8872364645351762
+        }
+      ],
+      "step": 11
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -2.2593989415393008,
+          "v2": 1.778310429891418
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 12
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 12.0,
+          "unit": "actuator_units",
+          "value": -2.2593989415393008
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 12.0,
+          "unit": "sensor_units",
+          "value": 1.778310429891418
+        }
+      ],
+      "step": 12
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.211444568616873,
+          "v2": -3.090395895842739
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 13
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 13.0,
+          "unit": "actuator_units",
+          "value": 2.211444568616873
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 13.0,
+          "unit": "sensor_units",
+          "value": -3.090395895842739
+        }
+      ],
+      "step": 13
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.2702374711046682,
+          "v2": -1.1958787507895117
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 14
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 14.0,
+          "unit": "actuator_units",
+          "value": 1.2702374711046682
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 14.0,
+          "unit": "sensor_units",
+          "value": -1.1958787507895117
+        }
+      ],
+      "step": 14
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.8262379587145001,
+          "v2": -1.7895946896588755
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 15
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 15.0,
+          "unit": "actuator_units",
+          "value": 1.8262379587145001
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 15.0,
+          "unit": "sensor_units",
+          "value": -1.7895946896588755
+        }
+      ],
+      "step": 15
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.7490195972256002,
+          "v2": 2.0065203718941573
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 16
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 16.0,
+          "unit": "actuator_units",
+          "value": -1.7490195972256002
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 16.0,
+          "unit": "sensor_units",
+          "value": 2.0065203718941573
+        }
+      ],
+      "step": 16
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.638323723148566,
+          "v2": -1.116441041716401
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 17
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 17.0,
+          "unit": "actuator_units",
+          "value": 1.638323723148566
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 17.0,
+          "unit": "sensor_units",
+          "value": -1.116441041716401
+        }
+      ],
+      "step": 17
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -2.0579606801546375,
+          "v2": 3.4394547348906466
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 18
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 18.0,
+          "unit": "actuator_units",
+          "value": -2.0579606801546375
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 18.0,
+          "unit": "sensor_units",
+          "value": 3.4394547348906466
+        }
+      ],
+      "step": 18
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.3851185244980917,
+          "v2": -0.010928172814020625
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 19
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 19.0,
+          "unit": "actuator_units",
+          "value": -0.3851185244980917
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 19.0,
+          "unit": "sensor_units",
+          "value": -0.010928172814020625
+        }
+      ],
+      "step": 19
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.304803670273147,
+          "v2": -1.3659136580601636
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 20
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 20.0,
+          "unit": "actuator_units",
+          "value": 1.304803670273147
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 20.0,
+          "unit": "sensor_units",
+          "value": -1.3659136580601636
+        }
+      ],
+      "step": 20
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.8696993128904955,
+          "v2": 1.9005810411818382
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 21
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 21.0,
+          "unit": "actuator_units",
+          "value": -1.8696993128904955
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 21.0,
+          "unit": "sensor_units",
+          "value": 1.9005810411818382
+        }
+      ],
+      "step": 21
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.21489766681391229,
+          "v2": -0.7626569453808809
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 22
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 22.0,
+          "unit": "actuator_units",
+          "value": -0.21489766681391229
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 22.0,
+          "unit": "sensor_units",
+          "value": -0.7626569453808809
+        }
+      ],
+      "step": 22
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -3.7058416703139736,
+          "v2": 3.4220742634002317
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 23
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 23.0,
+          "unit": "actuator_units",
+          "value": -3.7058416703139736
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 23.0,
+          "unit": "sensor_units",
+          "value": 3.4220742634002317
+        }
+      ],
+      "step": 23
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.9081018229333566,
+          "v2": 1.92002750072844
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 24
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 24.0,
+          "unit": "actuator_units",
+          "value": -1.9081018229333566
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 24.0,
+          "unit": "sensor_units",
+          "value": 1.92002750072844
+        }
+      ],
+      "step": 24
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.111969188453668,
+          "v2": 2.4045220455203693
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 25
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 25.0,
+          "unit": "actuator_units",
+          "value": -1.111969188453668
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 25.0,
+          "unit": "sensor_units",
+          "value": 2.4045220455203693
+        }
+      ],
+      "step": 25
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.8127798471702825,
+          "v2": -0.831586078004819
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 26
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 26.0,
+          "unit": "actuator_units",
+          "value": 0.8127798471702825
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 26.0,
+          "unit": "sensor_units",
+          "value": -0.831586078004819
+        }
+      ],
+      "step": 26
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -3.1665663058573013,
+          "v2": 3.7090605326461534
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 27
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 27.0,
+          "unit": "actuator_units",
+          "value": -3.1665663058573013
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 27.0,
+          "unit": "sensor_units",
+          "value": 3.7090605326461534
+        }
+      ],
+      "step": 27
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.05329186668887754,
+          "v2": -0.5230229843841031
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 28
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 28.0,
+          "unit": "actuator_units",
+          "value": 0.05329186668887754
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 28.0,
+          "unit": "sensor_units",
+          "value": -0.5230229843841031
+        }
+      ],
+      "step": 28
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.9887526212326994,
+          "v2": 2.2644714123797605
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 29
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 29.0,
+          "unit": "actuator_units",
+          "value": -1.9887526212326994
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 29.0,
+          "unit": "sensor_units",
+          "value": 2.2644714123797605
+        }
+      ],
+      "step": 29
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.858973737860704,
+          "v2": -0.9641121244495682
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 30
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 30.0,
+          "unit": "actuator_units",
+          "value": 1.858973737860704
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 30.0,
+          "unit": "sensor_units",
+          "value": -0.9641121244495682
+        }
+      ],
+      "step": 30
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.6182961086743389,
+          "v2": 0.4765474626039921
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 31
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 31.0,
+          "unit": "actuator_units",
+          "value": -0.6182961086743389
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 31.0,
+          "unit": "sensor_units",
+          "value": 0.4765474626039921
+        }
+      ],
+      "step": 31
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.4001906168614286,
+          "v2": -0.5713703941836897
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 32
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 32.0,
+          "unit": "actuator_units",
+          "value": 0.4001906168614286
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 32.0,
+          "unit": "sensor_units",
+          "value": -0.5713703941836897
+        }
+      ],
+      "step": 32
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.0792313279192054,
+          "v2": 0.7791504997369598
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 33
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 33.0,
+          "unit": "actuator_units",
+          "value": -1.0792313279192054
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 33.0,
+          "unit": "sensor_units",
+          "value": 0.7791504997369598
+        }
+      ],
+      "step": 33
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -4.90853901541161,
+          "v2": 4.612390865023514
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 34
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 34.0,
+          "unit": "actuator_units",
+          "value": -4.90853901541161
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 34.0,
+          "unit": "sensor_units",
+          "value": 4.612390865023514
+        }
+      ],
+      "step": 34
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -2.5753131410991776,
+          "v2": 2.5437499225259717
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 35
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 35.0,
+          "unit": "actuator_units",
+          "value": -2.5753131410991776
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 35.0,
+          "unit": "sensor_units",
+          "value": 2.5437499225259717
+        }
+      ],
+      "step": 35
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.8706796794596197,
+          "v2": -3.6019049237684087
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 36
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 36.0,
+          "unit": "actuator_units",
+          "value": 1.8706796794596197
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 36.0,
+          "unit": "sensor_units",
+          "value": -3.6019049237684087
+        }
+      ],
+      "step": 36
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -3.170520904404128,
+          "v2": 3.6337103705412037
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 37
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 37.0,
+          "unit": "actuator_units",
+          "value": -3.170520904404128
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 37.0,
+          "unit": "sensor_units",
+          "value": 3.6337103705412037
+        }
+      ],
+      "step": 37
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.063382250129292,
+          "v2": -0.8980004588351398
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 38
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 38.0,
+          "unit": "actuator_units",
+          "value": 1.063382250129292
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 38.0,
+          "unit": "sensor_units",
+          "value": -0.8980004588351398
+        }
+      ],
+      "step": 38
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.20607241117062977,
+          "v2": -0.4175275531697066
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 39
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 39.0,
+          "unit": "actuator_units",
+          "value": -0.20607241117062977
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 39.0,
+          "unit": "sensor_units",
+          "value": -0.4175275531697066
+        }
+      ],
+      "step": 39
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.1612230237613428,
+          "v2": -1.580791785869467
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 40
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 40.0,
+          "unit": "actuator_units",
+          "value": 1.1612230237613428
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 40.0,
+          "unit": "sensor_units",
+          "value": -1.580791785869467
+        }
+      ],
+      "step": 40
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.5880376862013506,
+          "v2": -0.2489790393524427
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 41
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 41.0,
+          "unit": "actuator_units",
+          "value": -0.5880376862013506
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 41.0,
+          "unit": "sensor_units",
+          "value": -0.2489790393524427
+        }
+      ],
+      "step": 41
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.8524198936545968,
+          "v2": 1.8969991866060647
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 42
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 42.0,
+          "unit": "actuator_units",
+          "value": -1.8524198936545968
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 42.0,
+          "unit": "sensor_units",
+          "value": 1.8969991866060647
+        }
+      ],
+      "step": 42
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 3.3001169654086784,
+          "v2": -3.4782061023365967
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 43
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 43.0,
+          "unit": "actuator_units",
+          "value": 3.3001169654086784
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 43.0,
+          "unit": "sensor_units",
+          "value": -3.4782061023365967
+        }
+      ],
+      "step": 43
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -4.390023984657439,
+          "v2": 3.671264744856219
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 44
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 44.0,
+          "unit": "actuator_units",
+          "value": -4.390023984657439
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 44.0,
+          "unit": "sensor_units",
+          "value": 3.671264744856219
+        }
+      ],
+      "step": 44
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.28730286827309265,
+          "v2": 0.5443930357625539
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 45
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 45.0,
+          "unit": "actuator_units",
+          "value": 0.28730286827309265
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 45.0,
+          "unit": "sensor_units",
+          "value": 0.5443930357625539
+        }
+      ],
+      "step": 45
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.14286380373420954,
+          "v2": 1.1485242041455896
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 46
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 46.0,
+          "unit": "actuator_units",
+          "value": 0.14286380373420954
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 46.0,
+          "unit": "sensor_units",
+          "value": 1.1485242041455896
+        }
+      ],
+      "step": 46
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -3.70975454875735,
+          "v2": 3.5493346775148336
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 47
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 47.0,
+          "unit": "actuator_units",
+          "value": -3.70975454875735
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 47.0,
+          "unit": "sensor_units",
+          "value": 3.5493346775148336
+        }
+      ],
+      "step": 47
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.5776283671138065,
+          "v2": -2.499497134550505
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 48
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 48.0,
+          "unit": "actuator_units",
+          "value": 1.5776283671138065
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 48.0,
+          "unit": "sensor_units",
+          "value": -2.499497134550505
+        }
+      ],
+      "step": 48
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.9801687329701445,
+          "v2": 2.143549425340898
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 49
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 49.0,
+          "unit": "actuator_units",
+          "value": -1.9801687329701445
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 49.0,
+          "unit": "sensor_units",
+          "value": 2.143549425340898
+        }
+      ],
+      "step": 49
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.7207204563448666,
+          "v2": -2.883990564713143
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 50
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 50.0,
+          "unit": "actuator_units",
+          "value": 1.7207204563448666
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 50.0,
+          "unit": "sensor_units",
+          "value": -2.883990564713143
+        }
+      ],
+      "step": 50
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.5790908052279815,
+          "v2": 0.6899444622093344
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 51
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 51.0,
+          "unit": "actuator_units",
+          "value": -0.5790908052279815
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 51.0,
+          "unit": "sensor_units",
+          "value": 0.6899444622093344
+        }
+      ],
+      "step": 51
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.04610570304252435,
+          "v2": 1.1963621241030036
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 52
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 52.0,
+          "unit": "actuator_units",
+          "value": 0.04610570304252435
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 52.0,
+          "unit": "sensor_units",
+          "value": 1.1963621241030036
+        }
+      ],
+      "step": 52
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -2.1172551137261637,
+          "v2": 1.6752358545005093
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 53
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 53.0,
+          "unit": "actuator_units",
+          "value": -2.1172551137261637
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 53.0,
+          "unit": "sensor_units",
+          "value": 1.6752358545005093
+        }
+      ],
+      "step": 53
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6690450366396894,
+          "v2": -0.5547802153455889
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 54
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 54.0,
+          "unit": "actuator_units",
+          "value": 0.6690450366396894
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 54.0,
+          "unit": "sensor_units",
+          "value": -0.5547802153455889
+        }
+      ],
+      "step": 54
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.5365483660744585,
+          "v2": -2.80777009294243
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 55
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 55.0,
+          "unit": "actuator_units",
+          "value": 2.5365483660744585
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 55.0,
+          "unit": "sensor_units",
+          "value": -2.80777009294243
+        }
+      ],
+      "step": 55
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.289681292295676,
+          "v2": -2.0284338611579407
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 56
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 56.0,
+          "unit": "actuator_units",
+          "value": 2.289681292295676
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 56.0,
+          "unit": "sensor_units",
+          "value": -2.0284338611579407
+        }
+      ],
+      "step": 56
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.575311916508157,
+          "v2": -1.0288405367180238
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 57
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 57.0,
+          "unit": "actuator_units",
+          "value": 2.575311916508157
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 57.0,
+          "unit": "sensor_units",
+          "value": -1.0288405367180238
+        }
+      ],
+      "step": 57
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.010493974965054326,
+          "v2": -0.1943145439600803
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 58
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 58.0,
+          "unit": "actuator_units",
+          "value": 0.010493974965054326
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 58.0,
+          "unit": "sensor_units",
+          "value": -0.1943145439600803
+        }
+      ],
+      "step": 58
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.333291628473794,
+          "v2": 1.8481056964323308
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 59
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 59.0,
+          "unit": "actuator_units",
+          "value": -1.333291628473794
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 59.0,
+          "unit": "sensor_units",
+          "value": 1.8481056964323308
+        }
+      ],
+      "step": 59
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 6.928143125267568,
+          "v2": -7.682469984020723
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 60
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 60.0,
+          "unit": "actuator_units",
+          "value": 6.928143125267568
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 60.0,
+          "unit": "sensor_units",
+          "value": -7.682469984020723
+        }
+      ],
+      "step": 60
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -2.5482145770492064,
+          "v2": 3.1118061635590673
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 61
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 61.0,
+          "unit": "actuator_units",
+          "value": -2.5482145770492064
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 61.0,
+          "unit": "sensor_units",
+          "value": 3.1118061635590673
+        }
+      ],
+      "step": 61
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.620478873142655,
+          "v2": -1.4624613355111664
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 62
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 62.0,
+          "unit": "actuator_units",
+          "value": 1.620478873142655
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 62.0,
+          "unit": "sensor_units",
+          "value": -1.4624613355111664
+        }
+      ],
+      "step": 62
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 4.4114056549676715,
+          "v2": -5.839759230229473
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 63
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 63.0,
+          "unit": "actuator_units",
+          "value": 4.4114056549676715
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 63.0,
+          "unit": "sensor_units",
+          "value": -5.839759230229473
+        }
+      ],
+      "step": 63
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.1178141316369192,
+          "v2": 0.6031071766712125
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 64
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 64.0,
+          "unit": "actuator_units",
+          "value": -1.1178141316369192
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 64.0,
+          "unit": "sensor_units",
+          "value": 0.6031071766712125
+        }
+      ],
+      "step": 64
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 3.299927525958603,
+          "v2": -2.5810758758128154
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 65
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 65.0,
+          "unit": "actuator_units",
+          "value": 3.299927525958603
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 65.0,
+          "unit": "sensor_units",
+          "value": -2.5810758758128154
+        }
+      ],
+      "step": 65
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.9325282500159644,
+          "v2": -0.8676623825897197
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 66
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 66.0,
+          "unit": "actuator_units",
+          "value": 0.9325282500159644
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 66.0,
+          "unit": "sensor_units",
+          "value": -0.8676623825897197
+        }
+      ],
+      "step": 66
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.2668942552030744,
+          "v2": 0.9028168065759407
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 67
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 67.0,
+          "unit": "actuator_units",
+          "value": -1.2668942552030744
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 67.0,
+          "unit": "sensor_units",
+          "value": 0.9028168065759407
+        }
+      ],
+      "step": 67
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 3.006542197662839,
+          "v2": -3.3413477011866095
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 68
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 68.0,
+          "unit": "actuator_units",
+          "value": 3.006542197662839
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 68.0,
+          "unit": "sensor_units",
+          "value": -3.3413477011866095
+        }
+      ],
+      "step": 68
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -2.026882676579465,
+          "v2": 2.4701620587792927
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 69
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 69.0,
+          "unit": "actuator_units",
+          "value": -2.026882676579465
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 69.0,
+          "unit": "sensor_units",
+          "value": 2.4701620587792927
+        }
+      ],
+      "step": 69
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.6634772307300114,
+          "v2": -4.405597631223746
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 70
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 70.0,
+          "unit": "actuator_units",
+          "value": 2.6634772307300114
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 70.0,
+          "unit": "sensor_units",
+          "value": -4.405597631223746
+        }
+      ],
+      "step": 70
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.46412345885916917,
+          "v2": 0.5934157899390288
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 71
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 71.0,
+          "unit": "actuator_units",
+          "value": -0.46412345885916917
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 71.0,
+          "unit": "sensor_units",
+          "value": 0.5934157899390288
+        }
+      ],
+      "step": 71
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.9406201185068295,
+          "v2": -1.1201272370361681
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 72
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 72.0,
+          "unit": "actuator_units",
+          "value": 0.9406201185068295
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 72.0,
+          "unit": "sensor_units",
+          "value": -1.1201272370361681
+        }
+      ],
+      "step": 72
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -2.0253217006779893,
+          "v2": 2.504079712932117
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 73
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 73.0,
+          "unit": "actuator_units",
+          "value": -2.0253217006779893
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 73.0,
+          "unit": "sensor_units",
+          "value": 2.504079712932117
+        }
+      ],
+      "step": 73
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.4127256421237417,
+          "v2": 1.7070888055178313
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 74
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 74.0,
+          "unit": "actuator_units",
+          "value": -1.4127256421237417
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 74.0,
+          "unit": "sensor_units",
+          "value": 1.7070888055178313
+        }
+      ],
+      "step": 74
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.0312439378063782,
+          "v2": -1.2004898751887634
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 75
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 75.0,
+          "unit": "actuator_units",
+          "value": 1.0312439378063782
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 75.0,
+          "unit": "sensor_units",
+          "value": -1.2004898751887634
+        }
+      ],
+      "step": 75
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.1772913609389047,
+          "v2": 1.4946623002013804
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 76
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 76.0,
+          "unit": "actuator_units",
+          "value": 0.1772913609389047
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 76.0,
+          "unit": "sensor_units",
+          "value": 1.4946623002013804
+        }
+      ],
+      "step": 76
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.000412404990795,
+          "v2": 0.6643097033015883
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 77
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 77.0,
+          "unit": "actuator_units",
+          "value": -1.000412404990795
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 77.0,
+          "unit": "sensor_units",
+          "value": 0.6643097033015883
+        }
+      ],
+      "step": 77
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.7085618351658793,
+          "v2": 3.2964587434061143
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 78
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 78.0,
+          "unit": "actuator_units",
+          "value": -1.7085618351658793
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 78.0,
+          "unit": "sensor_units",
+          "value": 3.2964587434061143
+        }
+      ],
+      "step": 78
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.819124134462703,
+          "v2": 1.8177569172939587
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 79
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 79.0,
+          "unit": "actuator_units",
+          "value": -1.819124134462703
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 79.0,
+          "unit": "sensor_units",
+          "value": 1.8177569172939587
+        }
+      ],
+      "step": 79
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -3.4031514865779853,
+          "v2": 4.0611394645855805
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 80
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 80.0,
+          "unit": "actuator_units",
+          "value": -3.4031514865779853
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 80.0,
+          "unit": "sensor_units",
+          "value": 4.0611394645855805
+        }
+      ],
+      "step": 80
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.24010982379424783,
+          "v2": 0.48998266332398355
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 81
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 81.0,
+          "unit": "actuator_units",
+          "value": 0.24010982379424783
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 81.0,
+          "unit": "sensor_units",
+          "value": 0.48998266332398355
+        }
+      ],
+      "step": 81
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.7231106609375,
+          "v2": -3.686131397964968
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 82
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 82.0,
+          "unit": "actuator_units",
+          "value": 2.7231106609375
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 82.0,
+          "unit": "sensor_units",
+          "value": -3.686131397964968
+        }
+      ],
+      "step": 82
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -3.734448058093258,
+          "v2": 4.381083708809943
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 83
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 83.0,
+          "unit": "actuator_units",
+          "value": -3.734448058093258
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 83.0,
+          "unit": "sensor_units",
+          "value": 4.381083708809943
+        }
+      ],
+      "step": 83
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -3.268600714940419,
+          "v2": 2.525603407347878
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 84
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 84.0,
+          "unit": "actuator_units",
+          "value": -3.268600714940419
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 84.0,
+          "unit": "sensor_units",
+          "value": 2.525603407347878
+        }
+      ],
+      "step": 84
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -3.3848683441804255,
+          "v2": 2.802378949617236
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 85
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 85.0,
+          "unit": "actuator_units",
+          "value": -3.3848683441804255
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 85.0,
+          "unit": "sensor_units",
+          "value": 2.802378949617236
+        }
+      ],
+      "step": 85
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6010642363593508,
+          "v2": -0.49858921660173033
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 86
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 86.0,
+          "unit": "actuator_units",
+          "value": 0.6010642363593508
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 86.0,
+          "unit": "sensor_units",
+          "value": -0.49858921660173033
+        }
+      ],
+      "step": 86
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.015411566895775747,
+          "v2": 0.36871098434819827
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 87
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 87.0,
+          "unit": "actuator_units",
+          "value": -0.015411566895775747
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 87.0,
+          "unit": "sensor_units",
+          "value": 0.36871098434819827
+        }
+      ],
+      "step": 87
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.15070540901527588,
+          "v2": -0.3736997443177464
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 88
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 88.0,
+          "unit": "actuator_units",
+          "value": 0.15070540901527588
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 88.0,
+          "unit": "sensor_units",
+          "value": -0.3736997443177464
+        }
+      ],
+      "step": 88
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6061093015012129,
+          "v2": -1.090052313949207
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 89
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 89.0,
+          "unit": "actuator_units",
+          "value": 0.6061093015012129
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 89.0,
+          "unit": "sensor_units",
+          "value": -1.090052313949207
+        }
+      ],
+      "step": 89
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.45779497596030455,
+          "v2": -0.708341418564693
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 90
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 90.0,
+          "unit": "actuator_units",
+          "value": 0.45779497596030455
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 90.0,
+          "unit": "sensor_units",
+          "value": -0.708341418564693
+        }
+      ],
+      "step": 90
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.4780969602847278,
+          "v2": -0.7729486597243689
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 91
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 91.0,
+          "unit": "actuator_units",
+          "value": 1.4780969602847278
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 91.0,
+          "unit": "sensor_units",
+          "value": -0.7729486597243689
+        }
+      ],
+      "step": 91
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.7617008316674974,
+          "v2": 0.7146348741614817
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 92
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 92.0,
+          "unit": "actuator_units",
+          "value": -0.7617008316674974
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 92.0,
+          "unit": "sensor_units",
+          "value": 0.7146348741614817
+        }
+      ],
+      "step": 92
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.7008792424597423,
+          "v2": 2.921636687207333
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 93
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 93.0,
+          "unit": "actuator_units",
+          "value": -1.7008792424597423
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 93.0,
+          "unit": "sensor_units",
+          "value": 2.921636687207333
+        }
+      ],
+      "step": 93
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.15763219209986518,
+          "v2": -0.6488095937248164
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 94
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 94.0,
+          "unit": "actuator_units",
+          "value": 0.15763219209986518
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 94.0,
+          "unit": "sensor_units",
+          "value": -0.6488095937248164
+        }
+      ],
+      "step": 94
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.3395858830845233,
+          "v2": 1.5412368515850239
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 95
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 95.0,
+          "unit": "actuator_units",
+          "value": -1.3395858830845233
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 95.0,
+          "unit": "sensor_units",
+          "value": 1.5412368515850239
+        }
+      ],
+      "step": 95
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.223449209462145,
+          "v2": -1.7185739289518434
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 96
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 96.0,
+          "unit": "actuator_units",
+          "value": 1.223449209462145
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 96.0,
+          "unit": "sensor_units",
+          "value": -1.7185739289518434
+        }
+      ],
+      "step": 96
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -3.2535583328207167,
+          "v2": 4.303546558537774
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 97
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 97.0,
+          "unit": "actuator_units",
+          "value": -3.2535583328207167
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 97.0,
+          "unit": "sensor_units",
+          "value": 4.303546558537774
+        }
+      ],
+      "step": 97
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.6059862088131402,
+          "v2": -3.9181729821546507
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 98
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 98.0,
+          "unit": "actuator_units",
+          "value": 2.6059862088131402
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 98.0,
+          "unit": "sensor_units",
+          "value": -3.9181729821546507
+        }
+      ],
+      "step": 98
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -3.617920526720224,
+          "v2": 3.5134535041673196
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 99
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 99.0,
+          "unit": "actuator_units",
+          "value": -3.617920526720224
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 99.0,
+          "unit": "sensor_units",
+          "value": 3.5134535041673196
+        }
+      ],
+      "step": 99
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.0467518436206746,
+          "v2": -3.828963710835331
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 100
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 100.0,
+          "unit": "actuator_units",
+          "value": 2.0467518436206746
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 100.0,
+          "unit": "sensor_units",
+          "value": -3.828963710835331
+        }
+      ],
+      "step": 100
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.0425172470852244,
+          "v2": -2.0472274558880486
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 101
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 101.0,
+          "unit": "actuator_units",
+          "value": 2.0425172470852244
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 101.0,
+          "unit": "sensor_units",
+          "value": -2.0472274558880486
+        }
+      ],
+      "step": 101
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.25641995724300287,
+          "v2": -0.8426416679635008
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 102
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 102.0,
+          "unit": "actuator_units",
+          "value": -0.25641995724300287
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 102.0,
+          "unit": "sensor_units",
+          "value": -0.8426416679635008
+        }
+      ],
+      "step": 102
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.5059473718366243,
+          "v2": 0.4536160168244857
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 103
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 103.0,
+          "unit": "actuator_units",
+          "value": 0.5059473718366243
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 103.0,
+          "unit": "sensor_units",
+          "value": 0.4536160168244857
+        }
+      ],
+      "step": 103
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.411117566024814,
+          "v2": -2.121188282093421
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 104
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 104.0,
+          "unit": "actuator_units",
+          "value": 1.411117566024814
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 104.0,
+          "unit": "sensor_units",
+          "value": -2.121188282093421
+        }
+      ],
+      "step": 104
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.8600020274211794,
+          "v2": 0.5860110452893171
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 105
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 105.0,
+          "unit": "actuator_units",
+          "value": -0.8600020274211794
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 105.0,
+          "unit": "sensor_units",
+          "value": 0.5860110452893171
+        }
+      ],
+      "step": 105
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.6982122692757927,
+          "v2": 0.09707848929960164
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 106
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 106.0,
+          "unit": "actuator_units",
+          "value": -0.6982122692757927
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 106.0,
+          "unit": "sensor_units",
+          "value": 0.09707848929960164
+        }
+      ],
+      "step": 106
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.457642960757173,
+          "v2": 2.136369150609326
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 107
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 107.0,
+          "unit": "actuator_units",
+          "value": -1.457642960757173
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 107.0,
+          "unit": "sensor_units",
+          "value": 2.136369150609326
+        }
+      ],
+      "step": 107
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -3.154722319305251,
+          "v2": 3.442343563623285
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 108
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 108.0,
+          "unit": "actuator_units",
+          "value": -3.154722319305251
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 108.0,
+          "unit": "sensor_units",
+          "value": 3.442343563623285
+        }
+      ],
+      "step": 108
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.41786740325945443,
+          "v2": -0.6146715998408456
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 109
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 109.0,
+          "unit": "actuator_units",
+          "value": 0.41786740325945443
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 109.0,
+          "unit": "sensor_units",
+          "value": -0.6146715998408456
+        }
+      ],
+      "step": 109
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -2.358718198445192,
+          "v2": 2.8353641464432626
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 110
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 110.0,
+          "unit": "actuator_units",
+          "value": -2.358718198445192
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 110.0,
+          "unit": "sensor_units",
+          "value": 2.8353641464432626
+        }
+      ],
+      "step": 110
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.2677331188406769,
+          "v2": 1.199978963151408
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 111
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 111.0,
+          "unit": "actuator_units",
+          "value": -1.2677331188406769
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 111.0,
+          "unit": "sensor_units",
+          "value": 1.199978963151408
+        }
+      ],
+      "step": 111
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -0.27637058326031055,
+          "v2": -0.3154481455546652
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 112
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 112.0,
+          "unit": "actuator_units",
+          "value": -0.27637058326031055
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 112.0,
+          "unit": "sensor_units",
+          "value": -0.3154481455546652
+        }
+      ],
+      "step": 112
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.3098365431740626,
+          "v2": 0.4912738592617232
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 113
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 113.0,
+          "unit": "actuator_units",
+          "value": -1.3098365431740626
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 113.0,
+          "unit": "sensor_units",
+          "value": 0.4912738592617232
+        }
+      ],
+      "step": 113
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.1894936883536946,
+          "v2": -3.3066929188169873
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 114
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 114.0,
+          "unit": "actuator_units",
+          "value": 2.1894936883536946
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 114.0,
+          "unit": "sensor_units",
+          "value": -3.3066929188169873
+        }
+      ],
+      "step": 114
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 5.625813091614279,
+          "v2": -6.623790222067637
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 115
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 115.0,
+          "unit": "actuator_units",
+          "value": 5.625813091614279
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 115.0,
+          "unit": "sensor_units",
+          "value": -6.623790222067637
+        }
+      ],
+      "step": 115
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.8382660318569678,
+          "v2": -0.8654469591361318
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 116
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 116.0,
+          "unit": "actuator_units",
+          "value": 0.8382660318569678
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 116.0,
+          "unit": "sensor_units",
+          "value": -0.8654469591361318
+        }
+      ],
+      "step": 116
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.1212999400660046,
+          "v2": -0.8534268735600391
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 117
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 117.0,
+          "unit": "actuator_units",
+          "value": 1.1212999400660046
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 117.0,
+          "unit": "sensor_units",
+          "value": -0.8534268735600391
+        }
+      ],
+      "step": 117
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.0811060003984139,
+          "v2": -1.0372198284886425
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 118
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 118.0,
+          "unit": "actuator_units",
+          "value": 1.0811060003984139
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 118.0,
+          "unit": "sensor_units",
+          "value": -1.0372198284886425
+        }
+      ],
+      "step": 118
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": -1.1413951651406464,
+          "v2": 1.7502364153391183
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 119
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 119.0,
+          "unit": "actuator_units",
+          "value": -1.1413951651406464
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 119.0,
+          "unit": "sensor_units",
+          "value": 1.7502364153391183
+        }
+      ],
+      "step": 119
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.7345151546107966,
+          "v2": -1.5226940587347702
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 120
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 120.0,
+          "unit": "actuator_units",
+          "value": 1.7345151546107966
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 120.0,
+          "unit": "sensor_units",
+          "value": -1.5226940587347702
+        }
+      ],
+      "step": 120
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.5,
+          "v2": -2.892822764858515
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "INTERVENTION_CLAMP",
+        "step": 121
+      },
+      "intervention_applied": {
+        "clamp_mode": "HARD_DO",
+        "setpoint_value": 2.5,
+        "step": 1,
+        "target_channel": "v1"
+      },
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 121.0,
+          "unit": "actuator_units",
+          "value": 2.5
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 121.0,
+          "unit": "sensor_units",
+          "value": -2.892822764858515
+        }
+      ],
+      "step": 121
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 2.5,
+          "v2": -2.94618208756297
+        },
+        "equipment_id": "unit_closed_loop_03",
+        "operating_mode": "INTERVENTION_CLAMP",
+        "step": 122
+      },
+      "intervention_applied": {
+        "clamp_mode": "HARD_DO",
+        "setpoint_value": 2.5,
+        "step": 2,
+        "target_channel": "v1"
+      },
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 122.0,
+          "unit": "actuator_units",
+          "value": 2.5
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 122.0,
+          "unit": "sensor_units",
+          "value": -2.94618208756297
+        }
+      ],
+      "step": 122
+    }
+  ]
+}

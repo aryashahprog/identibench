@@ -1,0 +1,3557 @@
+{
+  "environment_family": "threshold_activation_f2",
+  "equipment_id": "unit_thermal_load_02",
+  "n_steps": 122,
+  "schema_version": "1.0.0",
+  "task_id": "f2_id_pair_000_s101",
+  "timeline": [
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.4213813828243629,
+          "v2": 0.8925408674701
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 1
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 1.0,
+          "unit": "load_units",
+          "value": 1.4213813828243629
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 1.0,
+          "unit": "response_units",
+          "value": 0.8925408674701
+        }
+      ],
+      "step": 1
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.4650889217160366,
+          "v2": 0.82777732213832
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 2
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 2.0,
+          "unit": "load_units",
+          "value": 1.4650889217160366
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 2.0,
+          "unit": "response_units",
+          "value": 0.82777732213832
+        }
+      ],
+      "step": 2
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.2121092741099568,
+          "v2": 1.5578443873160126
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 3
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 3.0,
+          "unit": "load_units",
+          "value": 1.2121092741099568
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 3.0,
+          "unit": "response_units",
+          "value": 1.5578443873160126
+        }
+      ],
+      "step": 3
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.1501041725432093,
+          "v2": 2.303664346622089
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 4
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 4.0,
+          "unit": "load_units",
+          "value": 1.1501041725432093
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 4.0,
+          "unit": "response_units",
+          "value": 2.303664346622089
+        }
+      ],
+      "step": 4
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.0881269210726177,
+          "v2": 2.0410436675172736
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 5
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 5.0,
+          "unit": "load_units",
+          "value": 1.0881269210726177
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 5.0,
+          "unit": "response_units",
+          "value": 2.0410436675172736
+        }
+      ],
+      "step": 5
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.14576858617162453,
+          "v2": 0.18365598346303905
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 6
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 6.0,
+          "unit": "load_units",
+          "value": 0.14576858617162453
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 6.0,
+          "unit": "response_units",
+          "value": 0.18365598346303905
+        }
+      ],
+      "step": 6
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.4197604170761333,
+          "v2": 1.4694100691593541
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 7
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 7.0,
+          "unit": "load_units",
+          "value": 1.4197604170761333
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 7.0,
+          "unit": "response_units",
+          "value": 1.4694100691593541
+        }
+      ],
+      "step": 7
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.3152421153804497,
+          "v2": 2.118576330262493
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 8
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 8.0,
+          "unit": "load_units",
+          "value": 1.3152421153804497
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 8.0,
+          "unit": "response_units",
+          "value": 2.118576330262493
+        }
+      ],
+      "step": 8
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6236843190823993,
+          "v2": 1.357716372181173
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 9
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 9.0,
+          "unit": "load_units",
+          "value": 0.6236843190823993
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 9.0,
+          "unit": "response_units",
+          "value": 1.357716372181173
+        }
+      ],
+      "step": 9
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.4484952940597453,
+          "v2": 2.9375122690670077
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 10
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 10.0,
+          "unit": "load_units",
+          "value": 1.4484952940597453
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 10.0,
+          "unit": "response_units",
+          "value": 2.9375122690670077
+        }
+      ],
+      "step": 10
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6129714178812931,
+          "v2": -0.3935825719246926
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 11
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 11.0,
+          "unit": "load_units",
+          "value": 0.6129714178812931
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 11.0,
+          "unit": "response_units",
+          "value": -0.3935825719246926
+        }
+      ],
+      "step": 11
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.056196260124179,
+          "v2": 0.765047382526326
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 12
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 12.0,
+          "unit": "load_units",
+          "value": 1.056196260124179
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 12.0,
+          "unit": "response_units",
+          "value": 0.765047382526326
+        }
+      ],
+      "step": 12
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.2313791651772599,
+          "v2": -0.7045610524708623
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 13
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 13.0,
+          "unit": "load_units",
+          "value": 1.2313791651772599
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 13.0,
+          "unit": "response_units",
+          "value": -0.7045610524708623
+        }
+      ],
+      "step": 13
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.3453980934983497,
+          "v2": -1.878130902768253
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 14
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 14.0,
+          "unit": "load_units",
+          "value": 0.3453980934983497
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 14.0,
+          "unit": "response_units",
+          "value": -1.878130902768253
+        }
+      ],
+      "step": 14
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.4720012321191707,
+          "v2": 0.9175631485553601
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 15
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 15.0,
+          "unit": "load_units",
+          "value": 1.4720012321191707
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 15.0,
+          "unit": "response_units",
+          "value": 0.9175631485553601
+        }
+      ],
+      "step": 15
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.4968719028208391,
+          "v2": 1.1735870501380339
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 16
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 16.0,
+          "unit": "load_units",
+          "value": 0.4968719028208391
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 16.0,
+          "unit": "response_units",
+          "value": 1.1735870501380339
+        }
+      ],
+      "step": 16
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.09275895669822154,
+          "v2": -0.5647604305645956
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 17
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 17.0,
+          "unit": "load_units",
+          "value": 0.09275895669822154
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 17.0,
+          "unit": "response_units",
+          "value": -0.5647604305645956
+        }
+      ],
+      "step": 17
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.2471213660348965,
+          "v2": 1.0981244277312776
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 18
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 18.0,
+          "unit": "load_units",
+          "value": 1.2471213660348965
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 18.0,
+          "unit": "response_units",
+          "value": 1.0981244277312776
+        }
+      ],
+      "step": 18
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.9351570667378285,
+          "v2": 1.9760104171936335
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 19
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 19.0,
+          "unit": "load_units",
+          "value": 0.9351570667378285
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 19.0,
+          "unit": "response_units",
+          "value": 1.9760104171936335
+        }
+      ],
+      "step": 19
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.3107263920871743,
+          "v2": 2.5409911834383654
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 20
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 20.0,
+          "unit": "load_units",
+          "value": 0.3107263920871743
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 20.0,
+          "unit": "response_units",
+          "value": 2.5409911834383654
+        }
+      ],
+      "step": 20
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.7007560121579655,
+          "v2": -0.27420442205614326
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 21
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 21.0,
+          "unit": "load_units",
+          "value": 0.7007560121579655
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 21.0,
+          "unit": "response_units",
+          "value": -0.27420442205614326
+        }
+      ],
+      "step": 21
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.9329323510023799,
+          "v2": 1.9567047730184288
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 22
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 22.0,
+          "unit": "load_units",
+          "value": 0.9329323510023799
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 22.0,
+          "unit": "response_units",
+          "value": 1.9567047730184288
+        }
+      ],
+      "step": 22
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.7521019939569829,
+          "v2": 1.7358320750020684
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 23
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 23.0,
+          "unit": "load_units",
+          "value": 0.7521019939569829
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 23.0,
+          "unit": "response_units",
+          "value": 1.7358320750020684
+        }
+      ],
+      "step": 23
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6113112049822595,
+          "v2": 0.07897946051871318
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 24
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 24.0,
+          "unit": "load_units",
+          "value": 0.6113112049822595
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 24.0,
+          "unit": "response_units",
+          "value": 0.07897946051871318
+        }
+      ],
+      "step": 24
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.34078049636276486,
+          "v2": 0.6135456980683187
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 25
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 25.0,
+          "unit": "load_units",
+          "value": 0.34078049636276486
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 25.0,
+          "unit": "response_units",
+          "value": 0.6135456980683187
+        }
+      ],
+      "step": 25
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.13277667489154749,
+          "v2": -2.291990362207775
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 26
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 26.0,
+          "unit": "load_units",
+          "value": 0.13277667489154749
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 26.0,
+          "unit": "response_units",
+          "value": -2.291990362207775
+        }
+      ],
+      "step": 26
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6026658570581926,
+          "v2": 0.575326725762768
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 27
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 27.0,
+          "unit": "load_units",
+          "value": 0.6026658570581926
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 27.0,
+          "unit": "response_units",
+          "value": 0.575326725762768
+        }
+      ],
+      "step": 27
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.2795507727945229,
+          "v2": -1.1078401449546358
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 28
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 28.0,
+          "unit": "load_units",
+          "value": 0.2795507727945229
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 28.0,
+          "unit": "response_units",
+          "value": -1.1078401449546358
+        }
+      ],
+      "step": 28
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6236068090437911,
+          "v2": 0.3834071649945517
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 29
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 29.0,
+          "unit": "load_units",
+          "value": 0.6236068090437911
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 29.0,
+          "unit": "response_units",
+          "value": 0.3834071649945517
+        }
+      ],
+      "step": 29
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.214684792257466,
+          "v2": 1.6191062462802743
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 30
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 30.0,
+          "unit": "load_units",
+          "value": 1.214684792257466
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 30.0,
+          "unit": "response_units",
+          "value": 1.6191062462802743
+        }
+      ],
+      "step": 30
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.8158356417046694,
+          "v2": 2.398432267922705
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 31
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 31.0,
+          "unit": "load_units",
+          "value": 0.8158356417046694
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 31.0,
+          "unit": "response_units",
+          "value": 2.398432267922705
+        }
+      ],
+      "step": 31
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.05206528525025328,
+          "v2": 0.9998176698056791
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 32
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 32.0,
+          "unit": "load_units",
+          "value": 0.05206528525025328
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 32.0,
+          "unit": "response_units",
+          "value": 0.9998176698056791
+        }
+      ],
+      "step": 32
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.8313478949212361,
+          "v2": 0.7310327524306124
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 33
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 33.0,
+          "unit": "load_units",
+          "value": 0.8313478949212361
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 33.0,
+          "unit": "response_units",
+          "value": 0.7310327524306124
+        }
+      ],
+      "step": 33
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.4703289291667596,
+          "v2": 2.7753631733928503
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 34
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 34.0,
+          "unit": "load_units",
+          "value": 1.4703289291667596
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 34.0,
+          "unit": "response_units",
+          "value": 2.7753631733928503
+        }
+      ],
+      "step": 34
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.7175742203998374,
+          "v2": -0.27608354400725477
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 35
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 35.0,
+          "unit": "load_units",
+          "value": 0.7175742203998374
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 35.0,
+          "unit": "response_units",
+          "value": -0.27608354400725477
+        }
+      ],
+      "step": 35
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.3913740669226438,
+          "v2": 0.48525944393044007
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 36
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 36.0,
+          "unit": "load_units",
+          "value": 1.3913740669226438
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 36.0,
+          "unit": "response_units",
+          "value": 0.48525944393044007
+        }
+      ],
+      "step": 36
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6188044584263896,
+          "v2": 0.6870371164362633
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 37
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 37.0,
+          "unit": "load_units",
+          "value": 0.6188044584263896
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 37.0,
+          "unit": "response_units",
+          "value": 0.6870371164362633
+        }
+      ],
+      "step": 37
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.31012508413119,
+          "v2": 0.14119334245408302
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 38
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 38.0,
+          "unit": "load_units",
+          "value": 0.31012508413119
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 38.0,
+          "unit": "response_units",
+          "value": 0.14119334245408302
+        }
+      ],
+      "step": 38
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.9814461252250883,
+          "v2": 0.20427719714208858
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 39
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 39.0,
+          "unit": "load_units",
+          "value": 0.9814461252250883
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 39.0,
+          "unit": "response_units",
+          "value": 0.20427719714208858
+        }
+      ],
+      "step": 39
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.33250524820961574,
+          "v2": 1.9186215954809027
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 40
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 40.0,
+          "unit": "load_units",
+          "value": 0.33250524820961574
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 40.0,
+          "unit": "response_units",
+          "value": 1.9186215954809027
+        }
+      ],
+      "step": 40
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.9533194074398759,
+          "v2": 0.12566273164032138
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 41
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 41.0,
+          "unit": "load_units",
+          "value": 0.9533194074398759
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 41.0,
+          "unit": "response_units",
+          "value": 0.12566273164032138
+        }
+      ],
+      "step": 41
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.572594944333251,
+          "v2": 0.22144815818259594
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 42
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 42.0,
+          "unit": "load_units",
+          "value": 0.572594944333251
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 42.0,
+          "unit": "response_units",
+          "value": 0.22144815818259594
+        }
+      ],
+      "step": 42
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.4278352433161348,
+          "v2": 1.7907487060475078
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 43
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 43.0,
+          "unit": "load_units",
+          "value": 1.4278352433161348
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 43.0,
+          "unit": "response_units",
+          "value": 1.7907487060475078
+        }
+      ],
+      "step": 43
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.47341711842881,
+          "v2": 0.5365220215742699
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 44
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 44.0,
+          "unit": "load_units",
+          "value": 1.47341711842881
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 44.0,
+          "unit": "response_units",
+          "value": 0.5365220215742699
+        }
+      ],
+      "step": 44
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.23024444841691838,
+          "v2": -0.30511464284331197
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 45
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 45.0,
+          "unit": "load_units",
+          "value": 0.23024444841691838
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 45.0,
+          "unit": "response_units",
+          "value": -0.30511464284331197
+        }
+      ],
+      "step": 45
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.2108256086123201,
+          "v2": 1.3208158843879785
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 46
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 46.0,
+          "unit": "load_units",
+          "value": 1.2108256086123201
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 46.0,
+          "unit": "response_units",
+          "value": 1.3208158843879785
+        }
+      ],
+      "step": 46
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.734768827701769,
+          "v2": 2.0824281379328484
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 47
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 47.0,
+          "unit": "load_units",
+          "value": 0.734768827701769
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 47.0,
+          "unit": "response_units",
+          "value": 2.0824281379328484
+        }
+      ],
+      "step": 47
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.8499670492056502,
+          "v2": -0.11898657743349339
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 48
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 48.0,
+          "unit": "load_units",
+          "value": 0.8499670492056502
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 48.0,
+          "unit": "response_units",
+          "value": -0.11898657743349339
+        }
+      ],
+      "step": 48
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6597789896668738,
+          "v2": -0.5832414593365088
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 49
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 49.0,
+          "unit": "load_units",
+          "value": 0.6597789896668738
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 49.0,
+          "unit": "response_units",
+          "value": -0.5832414593365088
+        }
+      ],
+      "step": 49
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.0743077561414416,
+          "v2": 2.1425074526269348
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 50
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 50.0,
+          "unit": "load_units",
+          "value": 1.0743077561414416
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 50.0,
+          "unit": "response_units",
+          "value": 2.1425074526269348
+        }
+      ],
+      "step": 50
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.5900002544748851,
+          "v2": 1.23526338418369
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 51
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 51.0,
+          "unit": "load_units",
+          "value": 0.5900002544748851
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 51.0,
+          "unit": "response_units",
+          "value": 1.23526338418369
+        }
+      ],
+      "step": 51
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.1635664815053246,
+          "v2": 1.4945283293838403
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 52
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 52.0,
+          "unit": "load_units",
+          "value": 1.1635664815053246
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 52.0,
+          "unit": "response_units",
+          "value": 1.4945283293838403
+        }
+      ],
+      "step": 52
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.8086872147907207,
+          "v2": 0.7938198797639372
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 53
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 53.0,
+          "unit": "load_units",
+          "value": 0.8086872147907207
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 53.0,
+          "unit": "response_units",
+          "value": 0.7938198797639372
+        }
+      ],
+      "step": 53
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.13651985941818523,
+          "v2": -0.03397474875360518
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 54
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 54.0,
+          "unit": "load_units",
+          "value": 0.13651985941818523
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 54.0,
+          "unit": "response_units",
+          "value": -0.03397474875360518
+        }
+      ],
+      "step": 54
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.3940900692020037,
+          "v2": 1.457476849390577
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 55
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 55.0,
+          "unit": "load_units",
+          "value": 1.3940900692020037
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 55.0,
+          "unit": "response_units",
+          "value": 1.457476849390577
+        }
+      ],
+      "step": 55
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.9295558651266678,
+          "v2": 0.999652319641845
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 56
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 56.0,
+          "unit": "load_units",
+          "value": 0.9295558651266678
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 56.0,
+          "unit": "response_units",
+          "value": 0.999652319641845
+        }
+      ],
+      "step": 56
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.14650454645493804,
+          "v2": 1.5880524113982337
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 57
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 57.0,
+          "unit": "load_units",
+          "value": 0.14650454645493804
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 57.0,
+          "unit": "response_units",
+          "value": 1.5880524113982337
+        }
+      ],
+      "step": 57
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.04721602656397672,
+          "v2": -0.08137867004240322
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 58
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 58.0,
+          "unit": "load_units",
+          "value": 0.04721602656397672
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 58.0,
+          "unit": "response_units",
+          "value": -0.08137867004240322
+        }
+      ],
+      "step": 58
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.4861561887475552,
+          "v2": -0.07081468473012098
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 59
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 59.0,
+          "unit": "load_units",
+          "value": 0.4861561887475552
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 59.0,
+          "unit": "response_units",
+          "value": -0.07081468473012098
+        }
+      ],
+      "step": 59
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.4972228706524282,
+          "v2": 3.8065654954467583
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 60
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 60.0,
+          "unit": "load_units",
+          "value": 1.4972228706524282
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 60.0,
+          "unit": "response_units",
+          "value": 3.8065654954467583
+        }
+      ],
+      "step": 60
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.5717355120758383,
+          "v2": 0.5559605445011568
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 61
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 61.0,
+          "unit": "load_units",
+          "value": 0.5717355120758383
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 61.0,
+          "unit": "response_units",
+          "value": 0.5559605445011568
+        }
+      ],
+      "step": 61
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.5580012770468743,
+          "v2": 0.5693683951678553
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 62
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 62.0,
+          "unit": "load_units",
+          "value": 0.5580012770468743
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 62.0,
+          "unit": "response_units",
+          "value": 0.5693683951678553
+        }
+      ],
+      "step": 62
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.2649886670296138,
+          "v2": 2.6737428705521036
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 63
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 63.0,
+          "unit": "load_units",
+          "value": 1.2649886670296138
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 63.0,
+          "unit": "response_units",
+          "value": 2.6737428705521036
+        }
+      ],
+      "step": 63
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6519969374954113,
+          "v2": 0.46137142491428146
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 64
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 64.0,
+          "unit": "load_units",
+          "value": 0.6519969374954113
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 64.0,
+          "unit": "response_units",
+          "value": 0.46137142491428146
+        }
+      ],
+      "step": 64
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.061900296765125484,
+          "v2": 3.256162648872589
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 65
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 65.0,
+          "unit": "load_units",
+          "value": 0.061900296765125484
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 65.0,
+          "unit": "response_units",
+          "value": 3.256162648872589
+        }
+      ],
+      "step": 65
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.2017812492930891,
+          "v2": -1.3141608966407803
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 66
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 66.0,
+          "unit": "load_units",
+          "value": 0.2017812492930891
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 66.0,
+          "unit": "response_units",
+          "value": -1.3141608966407803
+        }
+      ],
+      "step": 66
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.8340873074546091,
+          "v2": -0.5713106880155957
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 67
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 67.0,
+          "unit": "load_units",
+          "value": 0.8340873074546091
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 67.0,
+          "unit": "response_units",
+          "value": -0.5713106880155957
+        }
+      ],
+      "step": 67
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.0410925286014416,
+          "v2": 2.7431083428209915
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 68
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 68.0,
+          "unit": "load_units",
+          "value": 1.0410925286014416
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 68.0,
+          "unit": "response_units",
+          "value": 2.7431083428209915
+        }
+      ],
+      "step": 68
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.5732277192013349,
+          "v2": -0.8443467556291325
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 69
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 69.0,
+          "unit": "load_units",
+          "value": 0.5732277192013349
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 69.0,
+          "unit": "response_units",
+          "value": -0.8443467556291325
+        }
+      ],
+      "step": 69
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.4136993980405717,
+          "v2": 2.247621156421084
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 70
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 70.0,
+          "unit": "load_units",
+          "value": 1.4136993980405717
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 70.0,
+          "unit": "response_units",
+          "value": 2.247621156421084
+        }
+      ],
+      "step": 70
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.5386395763884428,
+          "v2": 2.585882407897218
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 71
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 71.0,
+          "unit": "load_units",
+          "value": 0.5386395763884428
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 71.0,
+          "unit": "response_units",
+          "value": 2.585882407897218
+        }
+      ],
+      "step": 71
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.16941728772163922,
+          "v2": 0.604684711774877
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 72
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 72.0,
+          "unit": "load_units",
+          "value": 0.16941728772163922
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 72.0,
+          "unit": "response_units",
+          "value": 0.604684711774877
+        }
+      ],
+      "step": 72
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.5626609745861844,
+          "v2": -0.2375392588871501
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 73
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 73.0,
+          "unit": "load_units",
+          "value": 0.5626609745861844
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 73.0,
+          "unit": "response_units",
+          "value": -0.2375392588871501
+        }
+      ],
+      "step": 73
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.361269799172697,
+          "v2": 0.7332442429030124
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 74
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 74.0,
+          "unit": "load_units",
+          "value": 0.361269799172697
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 74.0,
+          "unit": "response_units",
+          "value": 0.7332442429030124
+        }
+      ],
+      "step": 74
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.3572495966516265,
+          "v2": 1.945142300417395
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 75
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 75.0,
+          "unit": "load_units",
+          "value": 1.3572495966516265
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 75.0,
+          "unit": "response_units",
+          "value": 1.945142300417395
+        }
+      ],
+      "step": 75
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.4046813088478496,
+          "v2": 2.0328526399515705
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 76
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 76.0,
+          "unit": "load_units",
+          "value": 1.4046813088478496
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 76.0,
+          "unit": "response_units",
+          "value": 2.0328526399515705
+        }
+      ],
+      "step": 76
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.8472995228654319,
+          "v2": 0.8271514657320564
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 77
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 77.0,
+          "unit": "load_units",
+          "value": 0.8472995228654319
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 77.0,
+          "unit": "response_units",
+          "value": 0.8271514657320564
+        }
+      ],
+      "step": 77
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.3350695924546292,
+          "v2": 2.2217592208869656
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 78
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 78.0,
+          "unit": "load_units",
+          "value": 1.3350695924546292
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 78.0,
+          "unit": "response_units",
+          "value": 2.2217592208869656
+        }
+      ],
+      "step": 78
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.7109423861303326,
+          "v2": 0.11632677070703823
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 79
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 79.0,
+          "unit": "load_units",
+          "value": 0.7109423861303326
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 79.0,
+          "unit": "response_units",
+          "value": 0.11632677070703823
+        }
+      ],
+      "step": 79
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.1887723658881324,
+          "v2": 2.0041961435068645
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 80
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 80.0,
+          "unit": "load_units",
+          "value": 1.1887723658881324
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 80.0,
+          "unit": "response_units",
+          "value": 2.0041961435068645
+        }
+      ],
+      "step": 80
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.23157316539123957,
+          "v2": -1.358894157366025
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 81
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 81.0,
+          "unit": "load_units",
+          "value": 0.23157316539123957
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 81.0,
+          "unit": "response_units",
+          "value": -1.358894157366025
+        }
+      ],
+      "step": 81
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.1120847272164278,
+          "v2": 2.0489292351197177
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 82
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 82.0,
+          "unit": "load_units",
+          "value": 1.1120847272164278
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 82.0,
+          "unit": "response_units",
+          "value": 2.0489292351197177
+        }
+      ],
+      "step": 82
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6015015131401273,
+          "v2": 1.3548690219406827
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 83
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 83.0,
+          "unit": "load_units",
+          "value": 0.6015015131401273
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 83.0,
+          "unit": "response_units",
+          "value": 1.3548690219406827
+        }
+      ],
+      "step": 83
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.3939870928056535,
+          "v2": 0.6125658858502436
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 84
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 84.0,
+          "unit": "load_units",
+          "value": 1.3939870928056535
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 84.0,
+          "unit": "response_units",
+          "value": 0.6125658858502436
+        }
+      ],
+      "step": 84
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.7948630319474033,
+          "v2": 1.1106582128058653
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 85
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 85.0,
+          "unit": "load_units",
+          "value": 0.7948630319474033
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 85.0,
+          "unit": "response_units",
+          "value": 1.1106582128058653
+        }
+      ],
+      "step": 85
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.11110603167755168,
+          "v2": 0.007596910539157578
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 86
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 86.0,
+          "unit": "load_units",
+          "value": 0.11110603167755168
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 86.0,
+          "unit": "response_units",
+          "value": 0.007596910539157578
+        }
+      ],
+      "step": 86
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.2631977080604044,
+          "v2": 1.450975985507538
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 87
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 87.0,
+          "unit": "load_units",
+          "value": 0.2631977080604044
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 87.0,
+          "unit": "response_units",
+          "value": 1.450975985507538
+        }
+      ],
+      "step": 87
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.0633303219350963,
+          "v2": 1.0449113366089346
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 88
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 88.0,
+          "unit": "load_units",
+          "value": 0.0633303219350963
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 88.0,
+          "unit": "response_units",
+          "value": 1.0449113366089346
+        }
+      ],
+      "step": 88
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.1286615755335228,
+          "v2": 1.9197736457558603
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 89
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 89.0,
+          "unit": "load_units",
+          "value": 1.1286615755335228
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 89.0,
+          "unit": "response_units",
+          "value": 1.9197736457558603
+        }
+      ],
+      "step": 89
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.09271002745690077,
+          "v2": 1.6544289179931648
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 90
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 90.0,
+          "unit": "load_units",
+          "value": 0.09271002745690077
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 90.0,
+          "unit": "response_units",
+          "value": 1.6544289179931648
+        }
+      ],
+      "step": 90
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.1274257582043834,
+          "v2": -0.5303522900039743
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 91
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 91.0,
+          "unit": "load_units",
+          "value": 0.1274257582043834
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 91.0,
+          "unit": "response_units",
+          "value": -0.5303522900039743
+        }
+      ],
+      "step": 91
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.13562106483358666,
+          "v2": -0.7276184041858463
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 92
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 92.0,
+          "unit": "load_units",
+          "value": 0.13562106483358666
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 92.0,
+          "unit": "response_units",
+          "value": -0.7276184041858463
+        }
+      ],
+      "step": 92
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.3918456195098527,
+          "v2": 0.39689811197165165
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 93
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 93.0,
+          "unit": "load_units",
+          "value": 0.3918456195098527
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 93.0,
+          "unit": "response_units",
+          "value": 0.39689811197165165
+        }
+      ],
+      "step": 93
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.29253856250419946,
+          "v2": -1.1220870478887752
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 94
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 94.0,
+          "unit": "load_units",
+          "value": 0.29253856250419946
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 94.0,
+          "unit": "response_units",
+          "value": -1.1220870478887752
+        }
+      ],
+      "step": 94
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6159495900143286,
+          "v2": 1.1379646405266854
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 95
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 95.0,
+          "unit": "load_units",
+          "value": 0.6159495900143286
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 95.0,
+          "unit": "response_units",
+          "value": 1.1379646405266854
+        }
+      ],
+      "step": 95
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.4005976138322183,
+          "v2": 2.1614555344497033
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 96
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 96.0,
+          "unit": "load_units",
+          "value": 0.4005976138322183
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 96.0,
+          "unit": "response_units",
+          "value": 2.1614555344497033
+        }
+      ],
+      "step": 96
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.5155202213159631,
+          "v2": 1.44183008685459
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 97
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 97.0,
+          "unit": "load_units",
+          "value": 0.5155202213159631
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 97.0,
+          "unit": "response_units",
+          "value": 1.44183008685459
+        }
+      ],
+      "step": 97
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.2611382280524408,
+          "v2": -0.01609768419909363
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 98
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 98.0,
+          "unit": "load_units",
+          "value": 1.2611382280524408
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 98.0,
+          "unit": "response_units",
+          "value": -0.01609768419909363
+        }
+      ],
+      "step": 98
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.726920995441716,
+          "v2": 1.8703649652714365
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 99
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 99.0,
+          "unit": "load_units",
+          "value": 0.726920995441716
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 99.0,
+          "unit": "response_units",
+          "value": 1.8703649652714365
+        }
+      ],
+      "step": 99
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.408923359688873,
+          "v2": 0.4339899894255146
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 100
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 100.0,
+          "unit": "load_units",
+          "value": 1.408923359688873
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 100.0,
+          "unit": "response_units",
+          "value": 0.4339899894255146
+        }
+      ],
+      "step": 100
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.4591585028633027,
+          "v2": 0.3390454206784346
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 101
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 101.0,
+          "unit": "load_units",
+          "value": 1.4591585028633027
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 101.0,
+          "unit": "response_units",
+          "value": 0.3390454206784346
+        }
+      ],
+      "step": 101
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.0635169778843863,
+          "v2": 1.624374511551812
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 102
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 102.0,
+          "unit": "load_units",
+          "value": 1.0635169778843863
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 102.0,
+          "unit": "response_units",
+          "value": 1.624374511551812
+        }
+      ],
+      "step": 102
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.2161219748436511,
+          "v2": -0.7932627736910914
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 103
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 103.0,
+          "unit": "load_units",
+          "value": 0.2161219748436511
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 103.0,
+          "unit": "response_units",
+          "value": -0.7932627736910914
+        }
+      ],
+      "step": 103
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6243446262544092,
+          "v2": -0.6177172882091195
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 104
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 104.0,
+          "unit": "load_units",
+          "value": 0.6243446262544092
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 104.0,
+          "unit": "response_units",
+          "value": -0.6177172882091195
+        }
+      ],
+      "step": 104
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.8427714073829434,
+          "v2": 1.3002612555348918
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 105
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 105.0,
+          "unit": "load_units",
+          "value": 0.8427714073829434
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 105.0,
+          "unit": "response_units",
+          "value": 1.3002612555348918
+        }
+      ],
+      "step": 105
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6044414357678247,
+          "v2": 1.9635846120839897
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 106
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 106.0,
+          "unit": "load_units",
+          "value": 0.6044414357678247
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 106.0,
+          "unit": "response_units",
+          "value": 1.9635846120839897
+        }
+      ],
+      "step": 106
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.4554639536782025,
+          "v2": -0.3178217421362928
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 107
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 107.0,
+          "unit": "load_units",
+          "value": 0.4554639536782025
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 107.0,
+          "unit": "response_units",
+          "value": -0.3178217421362928
+        }
+      ],
+      "step": 107
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.0960791333050914,
+          "v2": 1.8296387389917406
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 108
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 108.0,
+          "unit": "load_units",
+          "value": 1.0960791333050914
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 108.0,
+          "unit": "response_units",
+          "value": 1.8296387389917406
+        }
+      ],
+      "step": 108
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.2036269068036396,
+          "v2": 2.289848763698462
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 109
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 109.0,
+          "unit": "load_units",
+          "value": 1.2036269068036396
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 109.0,
+          "unit": "response_units",
+          "value": 2.289848763698462
+        }
+      ],
+      "step": 109
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.8002897842359646,
+          "v2": 1.165579783044956
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 110
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 110.0,
+          "unit": "load_units",
+          "value": 0.8002897842359646
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 110.0,
+          "unit": "response_units",
+          "value": 1.165579783044956
+        }
+      ],
+      "step": 110
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.7402057109209303,
+          "v2": 1.0436242501701223
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 111
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 111.0,
+          "unit": "load_units",
+          "value": 0.7402057109209303
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 111.0,
+          "unit": "response_units",
+          "value": 1.0436242501701223
+        }
+      ],
+      "step": 111
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.4797640896976972,
+          "v2": 1.9072185975220013
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 112
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 112.0,
+          "unit": "load_units",
+          "value": 0.4797640896976972
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 112.0,
+          "unit": "response_units",
+          "value": 1.9072185975220013
+        }
+      ],
+      "step": 112
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.899691380379313,
+          "v2": 0.32409576625732983
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 113
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 113.0,
+          "unit": "load_units",
+          "value": 0.899691380379313
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 113.0,
+          "unit": "response_units",
+          "value": 0.32409576625732983
+        }
+      ],
+      "step": 113
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.099613050224689,
+          "v2": -0.27163997167051956
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 114
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 114.0,
+          "unit": "load_units",
+          "value": 1.099613050224689
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 114.0,
+          "unit": "response_units",
+          "value": -0.27163997167051956
+        }
+      ],
+      "step": 114
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 1.3488181778050234,
+          "v2": 3.9539692904608854
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 115
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 115.0,
+          "unit": "load_units",
+          "value": 1.3488181778050234
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 115.0,
+          "unit": "response_units",
+          "value": 3.9539692904608854
+        }
+      ],
+      "step": 115
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.13921934315080342,
+          "v2": -0.059619214798861814
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 116
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 116.0,
+          "unit": "load_units",
+          "value": 0.13921934315080342
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 116.0,
+          "unit": "response_units",
+          "value": -0.059619214798861814
+        }
+      ],
+      "step": 116
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.06906423464275158,
+          "v2": -0.36864802172761946
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 117
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 117.0,
+          "unit": "load_units",
+          "value": 0.06906423464275158
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 117.0,
+          "unit": "response_units",
+          "value": -0.36864802172761946
+        }
+      ],
+      "step": 117
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.25043646415701276,
+          "v2": 3.1012257765022433
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 118
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 118.0,
+          "unit": "load_units",
+          "value": 0.25043646415701276
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 118.0,
+          "unit": "response_units",
+          "value": 3.1012257765022433
+        }
+      ],
+      "step": 118
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.4340038524644889,
+          "v2": 0.42780492385683283
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 119
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 119.0,
+          "unit": "load_units",
+          "value": 0.4340038524644889
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 119.0,
+          "unit": "response_units",
+          "value": 0.42780492385683283
+        }
+      ],
+      "step": 119
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 0.6482559780551169,
+          "v2": 0.8980866385661245
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "PASSIVE_MONITORING",
+        "step": 120
+      },
+      "intervention_applied": null,
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 120.0,
+          "unit": "load_units",
+          "value": 0.6482559780551169
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 120.0,
+          "unit": "response_units",
+          "value": 0.8980866385661245
+        }
+      ],
+      "step": 120
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 3.5,
+          "v2": 1.2112281074936038
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "INTERVENTION_CLAMP",
+        "step": 121
+      },
+      "intervention_applied": {
+        "clamp_mode": "HARD_DO",
+        "setpoint_value": 3.5,
+        "step": 1,
+        "target_channel": "v1"
+      },
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 121.0,
+          "unit": "load_units",
+          "value": 3.5
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 121.0,
+          "unit": "response_units",
+          "value": 1.2112281074936038
+        }
+      ],
+      "step": 121
+    },
+    {
+      "equipment_state": {
+        "channels": {
+          "v1": 3.5,
+          "v2": 1.1491041988092552
+        },
+        "equipment_id": "unit_thermal_load_02",
+        "operating_mode": "INTERVENTION_CLAMP",
+        "step": 122
+      },
+      "intervention_applied": {
+        "clamp_mode": "HARD_DO",
+        "setpoint_value": 3.5,
+        "step": 2,
+        "target_channel": "v1"
+      },
+      "sensors": [
+        {
+          "channel_id": "v1",
+          "quality": "OK",
+          "timestamp_s": 122.0,
+          "unit": "load_units",
+          "value": 3.5
+        },
+        {
+          "channel_id": "v2",
+          "quality": "OK",
+          "timestamp_s": 122.0,
+          "unit": "response_units",
+          "value": 1.1491041988092552
+        }
+      ],
+      "step": 122
+    }
+  ]
+}
