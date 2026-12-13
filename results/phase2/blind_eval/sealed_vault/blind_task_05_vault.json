@@ -1,0 +1,40 @@
+{
+  "blind_id": "blind_task_05",
+  "eval_true_means": [
+    1.8658,
+    2.0956292775679994,
+    2.1034885815679996,
+    1.874953885568,
+    1.4100251895679996,
+    0.708702493568,
+    -0.229014202431999,
+    -1.4031248984319977,
+    -2.813629594432002,
+    -4.460528290431996,
+    -6.343820986431999
+  ],
+  "eval_true_variance": 0.80084601,
+  "family": "threshold_activation_f2",
+  "identifiable": true,
+  "mechanism": "THRESHOLD_ACTIVATION",
+  "server_init_config": {
+    "family": "threshold_activation_f2",
+    "identifiable": true,
+    "intervention_budget": 2,
+    "mechanism": "THRESHOLD_ACTIVATION",
+    "n_eval_points": 11,
+    "n_initial_obs": 60,
+    "pair_id": "f2_id_pair_000",
+    "seed": 9200,
+    "spec": {
+      "alpha": 0.9329,
+      "gamma": -1.3133,
+      "sigma_y": 0.8949,
+      "theta": 2.1048,
+      "x_eval_max": 5.0,
+      "x_max": 3.5,
+      "x_obs_max": 1.5
+    },
+    "task_id": "blind_task_05"
+  }
+}

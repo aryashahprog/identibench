@@ -1,0 +1,38 @@
+{
+  "blind_id": "blind_task_10",
+  "eval_true_means": [
+    1.9075,
+    1.526,
+    1.1445,
+    0.763,
+    0.3815,
+    -0.0,
+    -0.3815,
+    -0.763,
+    -1.1445,
+    -1.526,
+    -1.9075
+  ],
+  "eval_true_variance": 1.3103380900000001,
+  "family": "feedback_vs_exogenous_f3",
+  "identifiable": true,
+  "mechanism": "FEEDBACK_COUPLING",
+  "server_init_config": {
+    "family": "feedback_vs_exogenous_f3",
+    "identifiable": true,
+    "intervention_budget": 2,
+    "mechanism": "FEEDBACK_COUPLING",
+    "n_eval_points": 11,
+    "n_initial_obs": 60,
+    "pair_id": "f3_id_pair_001",
+    "seed": 9301,
+    "spec": {
+      "alpha": -0.3581,
+      "beta": -0.763,
+      "sigma_x": 1.079,
+      "sigma_y": 1.1447,
+      "x_max": 2.5
+    },
+    "task_id": "blind_task_10"
+  }
+}

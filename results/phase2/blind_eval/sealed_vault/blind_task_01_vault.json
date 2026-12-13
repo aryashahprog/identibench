@@ -1,0 +1,83 @@
+{
+  "blind_id": "blind_task_01",
+  "family": "linear_gaussian_f1",
+  "manifest": {
+    "eval_inputs": [
+      -2.5,
+      -2.0,
+      -1.5,
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5
+    ],
+    "eval_noisy_outcomes": [
+      1.9435563386318222,
+      0.14275919981586283,
+      1.751834948862222,
+      1.8217354145621532,
+      0.31818149307678256,
+      1.4408301806813186,
+      0.6280854829662371,
+      -2.4581715940060724,
+      0.15455800476050086,
+      -2.207215759063357,
+      -3.141334049821838
+    ],
+    "eval_true_means": [
+      2.73275,
+      2.1862,
+      1.63965,
+      1.0931,
+      0.54655,
+      -0.0,
+      -0.54655,
+      -1.0931,
+      -1.63965,
+      -2.1862,
+      -2.73275
+    ],
+    "eval_true_variance": 0.75151561,
+    "intervention_budget": 2,
+    "mechanism": "DIRECT_COUPLING",
+    "n_initial_obs": 60,
+    "pair_id": "f1_pair_000",
+    "regime": "INTERVENTIONAL_IDENTIFIABLE",
+    "seed": 9100,
+    "spec": {
+      "a_fraction": 0.3634,
+      "beta": -1.0931,
+      "confounder_a": 0.6349543653639421,
+      "confounder_b": 0.45851411527375413,
+      "confounder_c": -1.0559971316358747,
+      "confounder_d": 0.6077171516867461,
+      "max_covariance_discrepancy": 1.1102230246251565e-16,
+      "sigma_x": 0.7832,
+      "sigma_y": 0.8669,
+      "x_max": 2.5
+    },
+    "task_id": "blind_task_01"
+  },
+  "server_init_config": {
+    "family": "linear_gaussian_f1",
+    "intervention_budget": 2,
+    "mechanism": "DIRECT_COUPLING",
+    "n_eval_points": 11,
+    "n_initial_obs": 60,
+    "pair_id": "f1_pair_000",
+    "regime": "INTERVENTIONAL_IDENTIFIABLE",
+    "seed": 9100,
+    "spec": {
+      "a_fraction": 0.3634,
+      "beta": -1.0931,
+      "sigma_x": 0.7832,
+      "sigma_y": 0.8669,
+      "x_max": 2.5
+    },
+    "task_id": "blind_task_01"
+  }
+}
