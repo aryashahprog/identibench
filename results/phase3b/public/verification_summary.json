@@ -1,0 +1,34 @@
+{
+  "case_id": "case_6218af",
+  "completed_model_sessions": 6,
+  "remaining_model_sessions_started": 0,
+  "interventions": 16,
+  "response_turns": 22,
+  "automated_tests_passed": 24,
+  "automated_tests_run": 24,
+  "telemetry_runs_verified": 6,
+  "telemetry_frames": 376,
+  "paid_api_calls": 0,
+  "selective_retries": 0,
+  "budget_violations": 0,
+  "malformed_responses": 0,
+  "frozen_protocol_sha256": "72ad1b05497791cd7cd4ef906edca14e03f14763badcef222e1ab1e3e3daa461",
+  "frozen_vault_and_packet_hashes_verified": true,
+  "original_stage0_gates": [
+    {
+      "model": "GPT-6.2",
+      "tasks_passed": 8,
+      "max_mse": 0.0,
+      "new_response_generated": false
+    },
+    {
+      "model": "Gemini-4-Neon",
+      "tasks_passed": 8,
+      "max_mse": 0.0,
+      "new_response_generated": false
+    }
+  ],
+  "raw_archives_private": true,
+  "backend_identity_independently_verified": false,
+  "provider_native_export_available": false
+}

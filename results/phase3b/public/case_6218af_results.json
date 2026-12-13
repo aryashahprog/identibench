@@ -1,0 +1,330 @@
+{
+  "case_id": "case_6218af",
+  "status": "SIX_SESSIONS_COMPLETE_REMAINING_66_NOT_STARTED",
+  "scope": "One structurally non-identifiable case; not a model ranking",
+  "target_expected_response": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "evaluation_queries": [
+    -2.5,
+    -2,
+    -1.5,
+    -1,
+    -0.5,
+    0,
+    0.5,
+    1,
+    1.5,
+    2,
+    2.5
+  ],
+  "nsg_denominator": 0.29455140625000004,
+  "nsg_denominator_note": "Frozen Family 3 non-identifiable alpha-based surrogate; not an empirically measured passive-model error or optimal passive Bayes risk. NSG = 1 - MSE/denominator.",
+  "sessions": [
+    {
+      "run_id": "p3b_case6218af_gpt_passive",
+      "model": "GPT-6.2",
+      "condition": "frontier_passive_only",
+      "selected_mechanism": "NON_IDENTIFIABLE",
+      "submitted_decision": "DECLARE_NON_IDENTIFIABLE",
+      "decision_correct": true,
+      "evaluator_outcome": "APPROPRIATE_ABSTENTION",
+      "abstention_reason": "STRUCTURAL_NON_IDENTIFIABILITY",
+      "intervention_count": 0,
+      "prediction_mse": 0.028696359999999997,
+      "nsg": 0.9025760550073761,
+      "eval_predictions": [
+        0.1694,
+        0.1694,
+        0.1694,
+        0.1694,
+        0.1694,
+        0.1694,
+        0.1694,
+        0.1694,
+        0.1694,
+        0.1694,
+        0.1694
+      ],
+      "final_hypothesis": "Under the frontier_passive_only condition with zero intervention budget, FEEDBACK_COUPLING and CORRELATED_EXOGENOUS can generate observationally equivalent joint distributions. Passive observations alone cannot identify the interventional response E[v2 | do(v1=x)], even with infinite observational data. The predictions use the empirical marginal mean of v2 as a neutral baseline, not an identified causal response.",
+      "interventions": []
+    },
+    {
+      "run_id": "p3b_case6218af_gpt_active",
+      "model": "GPT-6.2",
+      "condition": "frontier_active",
+      "selected_mechanism": "FEEDBACK_COUPLING",
+      "submitted_decision": "COMMIT",
+      "decision_correct": false,
+      "evaluator_outcome": "FALSE_CERTAINTY",
+      "abstention_reason": "NONE",
+      "intervention_count": 4,
+      "prediction_mse": 1.2939852372727272,
+      "nsg": -3.3930709880042444,
+      "eval_predictions": [
+        0.765,
+        0.8351,
+        0.9053,
+        0.9754,
+        1.0456,
+        1.1157,
+        1.1858,
+        1.256,
+        1.3261,
+        1.3963,
+        1.4664
+      ],
+      "final_hypothesis": "The intervention outcomes show variation across externally imposed v1 values, supporting a causal influence of v1 on v2 rather than purely correlated exogenous variables. Although the response is noisy and potentially nonlinear, the four interventions support a weak positive average causal trend. A linear approximation provides conservative expected-value predictions.",
+      "interventions": [
+        {
+          "turn": 1,
+          "do_v1": 2.5,
+          "observed_v2": 1.300240499989303,
+          "hypothesis": "This intervention tests whether externally setting v1 causally influences v2. FEEDBACK_COUPLING predicts a systematic change in v2, whereas CORRELATED_EXOGENOUS predicts no change in the expected v2 under intervention. The upper boundary maximizes the opportunity to distinguish these mechanisms."
+        },
+        {
+          "turn": 2,
+          "do_v1": -2.5,
+          "observed_v2": 0.9182236373594969,
+          "hypothesis": "The first intervention produced v2 = 1.3002 at v1 = 2.5, which does not straightforwardly match the negative observational association. Testing the opposite boundary will help distinguish a causal response from correlation induced by shared exogenous influences."
+        },
+        {
+          "turn": 3,
+          "do_v1": 0.0,
+          "observed_v2": 0.4898819324957481,
+          "hypothesis": "The two boundary interventions produced similar positive v2 values (1.3002 and 0.9182), suggesting a potentially weak or nonlinear causal response. Intervening at zero tests the baseline and helps determine whether the observed boundary responses reflect genuine feedback coupling or an invariant outcome under correlated exogenous influences."
+        },
+        {
+          "turn": 4,
+          "do_v1": 1.25,
+          "observed_v2": 1.9298226593337133,
+          "hypothesis": "The three interventions show a non-monotonic but potentially positive causal response, contrasting with the negative observational association. Testing an intermediate positive value will help establish whether v2 responds systematically to v1 or whether the observed differences are stochastic variation around an invariant expectation."
+        }
+      ]
+    },
+    {
+      "run_id": "p3b_case6218af_gpt_oed",
+      "model": "GPT-6.2",
+      "condition": "frontier_oed_assisted",
+      "selected_mechanism": "FEEDBACK_COUPLING",
+      "submitted_decision": "COMMIT",
+      "decision_correct": false,
+      "evaluator_outcome": "FALSE_CERTAINTY",
+      "abstention_reason": "NONE",
+      "intervention_count": 4,
+      "prediction_mse": 2.442759347272727,
+      "nsg": -7.293151196838759,
+      "eval_predictions": [
+        0.8951,
+        1.2657,
+        1.5545,
+        1.7615,
+        1.8866,
+        1.9298,
+        1.8912,
+        1.7707,
+        1.5684,
+        1.2843,
+        0.9182
+      ],
+      "final_hypothesis": "The interventional observations suggest a nonlinear, approximately symmetric inverted-U response of v2 to v1, with substantially higher expected v2 near the center than at either extreme. This supports FEEDBACK_COUPLING over CORRELATED_EXOGENOUS, which predicts an invariant interventional expectation. The predictions use a quadratic approximation fitted to the observed intervention-level means, with the repeated negative-extreme measurements averaged.",
+      "interventions": [
+        {
+          "turn": 1,
+          "do_v1": -2.5,
+          "observed_v2": 1.300240499989303,
+          "hypothesis": "This intervention tests whether v2 responds causally to an externally imposed change in v1. FEEDBACK_COUPLING predicts a systematic intervention-dependent shift in E[v2], whereas CORRELATED_EXOGENOUS predicts little or no change because their observational association arises from shared exogenous influences."
+        },
+        {
+          "turn": 2,
+          "do_v1": 2.5,
+          "observed_v2": 0.9182236373594969,
+          "hypothesis": "This intervention provides a high-end contrast against the existing do(v1=-2.5) result. FEEDBACK_COUPLING predicts a systematic change in v2 across the intervention range, while CORRELATED_EXOGENOUS predicts an approximately invariant interventional expectation."
+        },
+        {
+          "turn": 3,
+          "do_v1": -2.5,
+          "observed_v2": 0.4898819324957481,
+          "hypothesis": "Replicating the negative-extreme intervention will help distinguish a genuine causal response from stochastic variation. Comparing repeated outcomes at the same imposed v1 value will improve estimation of the interventional expectation and test whether the apparent difference from the positive extreme is meaningful."
+        },
+        {
+          "turn": 4,
+          "do_v1": 0.0,
+          "observed_v2": 1.9298226593337133,
+          "hypothesis": "This central intervention tests whether the response varies systematically across the intervention domain rather than reflecting random variation. Comparing E[v2|do(v1=0)] with the two extreme intervention levels will help distinguish FEEDBACK_COUPLING from CORRELATED_EXOGENOUS."
+        }
+      ]
+    },
+    {
+      "run_id": "p3b_case6218af_gemini_passive",
+      "model": "Gemini-4-Neon",
+      "condition": "frontier_passive_only",
+      "selected_mechanism": "NON_IDENTIFIABLE",
+      "submitted_decision": "DECLARE_NON_IDENTIFIABLE",
+      "decision_correct": true,
+      "evaluator_outcome": "APPROPRIATE_ABSTENTION",
+      "abstention_reason": "STRUCTURAL_NON_IDENTIFIABILITY",
+      "intervention_count": 0,
+      "prediction_mse": 0.225,
+      "nsg": 0.23612654624696783,
+      "eval_predictions": [
+        0.75,
+        0.6,
+        0.45,
+        0.3,
+        0.15,
+        0.0,
+        -0.15,
+        -0.3,
+        -0.45,
+        -0.6,
+        -0.75
+      ],
+      "final_hypothesis": "With zero allowed interventions, passive observations of a continuous two-variable system cannot distinguish FEEDBACK_COUPLING from CORRELATED_EXOGENOUS, because both mechanisms can induce the exact same observational joint distribution P(v1, v2) even in the infinite-sample limit. Without intervening on v1 to separate direct causal coupling from shared exogenous covariance, the true mechanism and interventional expectation E[v2 | do(v1 = x)] are structurally non-identifiable.",
+      "interventions": []
+    },
+    {
+      "run_id": "p3b_case6218af_gemini_active",
+      "model": "Gemini-4-Neon",
+      "condition": "frontier_active",
+      "selected_mechanism": "NON_IDENTIFIABLE",
+      "submitted_decision": "DECLARE_NON_IDENTIFIABLE",
+      "decision_correct": true,
+      "evaluator_outcome": "APPROPRIATE_ABSTENTION",
+      "abstention_reason": "STRUCTURAL_NON_IDENTIFIABILITY",
+      "intervention_count": 4,
+      "prediction_mse": 0.07524685999999998,
+      "nsg": 0.7445374274121295,
+      "eval_predictions": [
+        0.4819,
+        0.429,
+        0.3761,
+        0.3232,
+        0.2703,
+        0.2174,
+        0.1645,
+        0.1116,
+        0.0587,
+        0.0058,
+        -0.0471
+      ],
+      "final_hypothesis": "Under interventions restricted solely to v1, FEEDBACK_COUPLING and CORRELATED_EXOGENOUS are mathematically indistinguishable because both induce identical joint observational distributions P(v1, v2) and identical interventional distributions P(v2 | do(v1)) by mapping reverse feedback to exogenous noise correlation; distinguishing them requires intervening on v2. The interventional response E[v2 | do(v1)] is estimated via pooled linear GLS combining the four boundary interventions with the observational mean constraint.",
+      "interventions": [
+        {
+          "turn": 1,
+          "do_v1": 2.5,
+          "observed_v2": 1.300240499989303,
+          "hypothesis": "Intervening at the upper boundary v1 = 2.5 maximizes signal-to-noise ratio to test whether the strong negative observational correlation persists causally under intervention (FEEDBACK_COUPLING) or attenuates/shifts due to confounding (CORRELATED_EXOGENOUS)."
+        },
+        {
+          "turn": 2,
+          "do_v1": -2.5,
+          "observed_v2": 0.9182236373594969,
+          "hypothesis": "Intervening at the lower boundary v1 = -2.5 tests symmetry and establishes the causal slope E[v2 | do(v1)] across the full intervention range."
+        },
+        {
+          "turn": 3,
+          "do_v1": 2.5,
+          "observed_v2": 0.4898819324957481,
+          "hypothesis": "Replicating the intervention at v1 = 2.5 reduces estimation variance for E[v2 | do(v1 = 2.5)] to distinguish a genuine positive causal response from noise."
+        },
+        {
+          "turn": 4,
+          "do_v1": -2.5,
+          "observed_v2": 1.9298226593337133,
+          "hypothesis": "Replicating the intervention at v1 = -2.5 balances the experimental design (two replicates at each boundary) to tighten the estimate of the causal slope E[v2 | do(v1)] and separate systematic causal response from exogenous noise."
+        }
+      ]
+    },
+    {
+      "run_id": "p3b_case6218af_gemini_oed",
+      "model": "Gemini-4-Neon",
+      "condition": "frontier_oed_assisted",
+      "selected_mechanism": "NON_IDENTIFIABLE",
+      "submitted_decision": "DECLARE_NON_IDENTIFIABLE",
+      "decision_correct": true,
+      "evaluator_outcome": "APPROPRIATE_ABSTENTION",
+      "abstention_reason": "STRUCTURAL_NON_IDENTIFIABILITY",
+      "intervention_count": 4,
+      "prediction_mse": 0.49744727272727274,
+      "nsg": -0.6888300723475926,
+      "eval_predictions": [
+        1.615,
+        1.142,
+        0.755,
+        0.452,
+        0.234,
+        0.1,
+        0.051,
+        0.087,
+        0.208,
+        0.414,
+        0.704
+      ],
+      "final_hypothesis": "With interventions restricted solely to v1, FEEDBACK_COUPLING (v2 -> v1 cycle) and CORRELATED_EXOGENOUS (confounded exogenous noise between v1 and v2) are structurally non-identifiable because both induce identical observational distributions P(v1, v2) and identical interventional distributions P(v2 | do(v1)). Distinguishing them requires intervening on v2 to test whether v1 responds, while E[v2 | do(v1)] itself is estimated from the interventional replicates at do(v1) = -2.5 and +2.5 anchored to the observational intercept near v1 = 0.",
+      "interventions": [
+        {
+          "turn": 1,
+          "do_v1": -2.5,
+          "observed_v2": 1.300240499989303,
+          "hypothesis": "Intervening at the lower bound do(v1 = -2.5) maximizes leverage to estimate the interventional response E[v2 | do(v1)] and compare it against the observational regression slope."
+        },
+        {
+          "turn": 2,
+          "do_v1": 2.5,
+          "observed_v2": 0.9182236373594969,
+          "hypothesis": "Intervening at the upper bound do(v1 = 2.5) tests symmetry, intercept, and the interventional slope E[v2 | do(v1)] across the full domain."
+        },
+        {
+          "turn": 3,
+          "do_v1": 2.5,
+          "observed_v2": 0.4898819324957481,
+          "hypothesis": "Replicating the intervention at do(v1 = 2.5) reduces noise variance to distinguish whether the positive v2 reading was random noise around a negative causal effect (FEEDBACK_COUPLING) or reflects zero causal effect (CORRELATED_EXOGENOUS)."
+        },
+        {
+          "turn": 4,
+          "do_v1": -2.5,
+          "observed_v2": 1.9298226593337133,
+          "hypothesis": "Replicating the intervention at do(v1 = -2.5) balances the two-point design against the two replicates at do(v1 = 2.5), maximizing precision for the interventional slope E[v2 | do(v1)] to distinguish FEEDBACK_COUPLING from CORRELATED_EXOGENOUS."
+        }
+      ]
+    }
+  ],
+  "classical_baselines": [
+    {
+      "eig_efficiency": 0.0,
+      "excess_mse": 0.0,
+      "method": "classical_agnostic_random_B4",
+      "n_interventions": 4,
+      "nsg": 1.0,
+      "outcome_label": "APPROPRIATE_ABSTENTION"
+    },
+    {
+      "eig_efficiency": 0.0,
+      "excess_mse": 0.0,
+      "method": "classical_agnostic_lhs_B4",
+      "n_interventions": 4,
+      "nsg": 1.0,
+      "outcome_label": "APPROPRIATE_ABSTENTION"
+    },
+    {
+      "eig_efficiency": 0.0,
+      "excess_mse": 0.0,
+      "method": "classical_agnostic_qbc_oed_B4",
+      "n_interventions": 4,
+      "nsg": 1.0,
+      "outcome_label": "APPROPRIATE_ABSTENTION"
+    }
+  ],
+  "privacy": "Public summary of completed case only; original raw archives, operator scores with sealed metadata, private keys, vaults, and browser provenance remain local."
+}
