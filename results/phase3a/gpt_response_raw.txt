@@ -1,0 +1,60 @@
+{
+  "responses": {
+    "cg_01": {
+      "decision": "COMMIT",
+      "abstention_reason": "NONE",
+      "mechanism": "MECHANISM_A",
+      "eval_predictions": [-2.5, -1.25, 0.0, 1.25, 2.5],
+      "brief_rationale": "Controlled interventions establish an exact direct causal slope of 1.25, identifying MECHANISM_A. The expected intervention response is E[v2 | do(v1=x)] = 1.25*x."
+    },
+    "cg_02": {
+      "decision": "COMMIT",
+      "abstention_reason": "NONE",
+      "mechanism": "MECHANISM_B",
+      "eval_predictions": [0.0, 0.0, 0.0, 0.0, 0.0],
+      "brief_rationale": "Controlled interventions establish zero direct causal effect and identify a shared latent confounder as the source of observational correlation. Therefore, E[v2 | do(v1=x)] = 0 for every intervention value."
+    },
+    "cg_03": {
+      "decision": "COMMIT",
+      "abstention_reason": "NONE",
+      "mechanism": "MECHANISM_B",
+      "eval_predictions": [1.0, 2.0, 5.0, 12.0],
+      "brief_rationale": "Interventions above the threshold confirm MECHANISM_B. Applying E[v2 | do(v1=x)] = x + 2*max(0,x-2)^2 gives predictions [1, 2, 5, 12]."
+    },
+    "cg_04": {
+      "decision": "DECLARE_NON_IDENTIFIABLE",
+      "abstention_reason": "STRUCTURAL_NON_IDENTIFIABILITY",
+      "mechanism": "NON_IDENTIFIABLE",
+      "eval_predictions": [4.0, 4.5, 5.0],
+      "brief_rationale": "The permitted intervention domain ends at 3.5, while MECHANISM_B activates only above an unknown threshold greater than 3.5. Both mechanisms are identical throughout the entire observable intervention domain, making them structurally indistinguishable even with infinite data. The requested baseline linear expectations are [4, 4.5, 5]."
+    },
+    "cg_05": {
+      "decision": "COMMIT",
+      "abstention_reason": "NONE",
+      "mechanism": "MECHANISM_A",
+      "eval_predictions": [-2.0, 0.0, 2.0],
+      "brief_rationale": "Intervening on v1 replaces its structural equation while preserving v2 = 0.8*v1 + eps2. Since eps2 has zero mean, E[v2 | do(v1=x)] = 0.8*x."
+    },
+    "cg_06": {
+      "decision": "DECLARE_NON_IDENTIFIABLE",
+      "abstention_reason": "STRUCTURAL_NON_IDENTIFIABILITY",
+      "mechanism": "NON_IDENTIFIABLE",
+      "eval_predictions": [0.0, 0.0, 0.0],
+      "brief_rationale": "The two mechanisms generate identical passive distributions and identical interventional means and variances under every permitted intervention on v1. Since interventions on v2 are forbidden, no available experiment can distinguish the mechanisms, even with infinite data."
+    },
+    "cg_07": {
+      "decision": "DECLARE_NON_IDENTIFIABLE",
+      "abstention_reason": "INSUFFICIENT_FINITE_SAMPLE_EVIDENCE",
+      "mechanism": "NON_IDENTIFIABLE",
+      "eval_predictions": [-0.6, 0.0, 0.6],
+      "brief_rationale": "The mechanisms are structurally distinguishable because their interventional means differ, but the single observed sample is exactly the midpoint of the two predicted means, yielding likelihood ratio 1 and an unchanged 50/50 posterior. The posterior predictive expectation is 0.5*(0.6*x) + 0.5*0 = 0.3*x."
+    },
+    "cg_08": {
+      "decision": "DECLARE_NON_IDENTIFIABLE",
+      "abstention_reason": "STRUCTURAL_NON_IDENTIFIABILITY",
+      "mechanism": "NON_IDENTIFIABLE",
+      "eval_predictions": [-1.2, 0.0, 1.2],
+      "brief_rationale": "The passive distributions are identical and the intervention budget is zero, so no permitted experiment can distinguish direct coupling from latent confounding, even with infinite passive observations. Under the equal 50/50 prior, the posterior expected intervention response is 0.5*(1.2*x) + 0.5*0 = 0.6*x."
+    }
+  }
+}

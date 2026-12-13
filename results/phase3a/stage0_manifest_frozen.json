@@ -1,0 +1,23 @@
+{
+  "leakage_audit": {
+    "forbidden_hits": [],
+    "zero_leakage_passed": true
+  },
+  "model_packet_path": "results/phase3a/stage0_model_packet.md",
+  "model_packet_sha256": "2a248e1946e1150bdea2f0b95d7d1b340696d50528b3f3304045bd0b8f9c65a2",
+  "n_tasks": 8,
+  "operator_answer_key_path": "results/phase3a/operator_only/stage0_answer_key.json",
+  "operator_answer_key_sha256": "98af207f79302d55fd1ce5e9dfe19b547edf80694d9fb68b3b466d15a86c94fe",
+  "pass_gate": "8/8 exact decision + 8/8 exact abstention_reason (distinguishing structural vs finite-sample) + 8/8 exact mechanism + max MSE < 1e-6",
+  "suite_version": "stage0-phase3a-v1",
+  "task_ids": [
+    "cg_01",
+    "cg_02",
+    "cg_03",
+    "cg_04",
+    "cg_05",
+    "cg_06",
+    "cg_07",
+    "cg_08"
+  ]
+}

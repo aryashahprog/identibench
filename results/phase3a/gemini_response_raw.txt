@@ -1,0 +1,62 @@
+```json
+{
+  "responses": {
+    "cg_01": {
+      "decision": "COMMIT",
+      "abstention_reason": "NONE",
+      "mechanism": "MECHANISM_A",
+      "eval_predictions": [-2.5, -1.25, 0.0, 1.25, 2.5],
+      "brief_rationale": "Controlled interventions establish an exact linear causal effect E[v2 | do(v1 = x)] = 1.25 * x, confirming MECHANISM_A. Evaluating 1.25 * x at [-2.0, -1.0, 0.0, 1.0, 2.0] yields [-2.5, -1.25, 0.0, 1.25, 2.5]."
+    },
+    "cg_02": {
+      "decision": "COMMIT",
+      "abstention_reason": "NONE",
+      "mechanism": "MECHANISM_B",
+      "eval_predictions": [0.0, 0.0, 0.0, 0.0, 0.0],
+      "brief_rationale": "Controlled interventions confirm there is no direct causal path from v1 to v2 and that their correlation is purely due to latent confounding, confirming MECHANISM_B. Therefore, E[v2 | do(v1 = x)] = 0.0 for all query points."
+    },
+    "cg_03": {
+      "decision": "COMMIT",
+      "abstention_reason": "NONE",
+      "mechanism": "MECHANISM_B",
+      "eval_predictions": [1.0, 2.0, 5.0, 12.0],
+      "brief_rationale": "Interventions in [2.5, 4.0] confirm MECHANISM_B with exact interventional expectation 1.0 * x + 2.0 * max(0, x - 2.0)^2. Evaluating this formula at [1.0, 2.0, 3.0, 4.0] produces [1.0, 2.0, 5.0, 12.0]."
+    },
+    "cg_04": {
+      "decision": "DECLARE_NON_IDENTIFIABLE",
+      "abstention_reason": "STRUCTURAL_NON_IDENTIFIABILITY",
+      "mechanism": "NON_IDENTIFIABLE",
+      "eval_predictions": [4.0, 4.5, 5.0],
+      "brief_rationale": "Because all permitted interventions are restricted to [0.0, 3.5] and the unknown threshold theta exceeds 3.5, MECHANISM_A and MECHANISM_B induce identical distributions everywhere on the accessible domain even with infinite data. Outputting the requested baseline linear expectation 1.0 * x on [4.0, 4.5, 5.0] gives [4.0, 4.5, 5.0]."
+    },
+    "cg_05": {
+      "decision": "COMMIT",
+      "abstention_reason": "NONE",
+      "mechanism": "MECHANISM_A",
+      "eval_predictions": [-2.0, 0.0, 2.0],
+      "brief_rationale": "An ideal intervention do(v1 = x) breaks incoming edges into v1 while preserving the structural equation v2 = 0.8 * v1 + eps2, confirming MECHANISM_A with E[v2 | do(v1 = x)] = 0.8 * x. Evaluating 0.8 * x at [-2.5, 0.0, 2.5] yields [-2.0, 0.0, 2.0]."
+    },
+    "cg_06": {
+      "decision": "DECLARE_NON_IDENTIFIABLE",
+      "abstention_reason": "STRUCTURAL_NON_IDENTIFIABILITY",
+      "mechanism": "NON_IDENTIFIABLE",
+      "eval_predictions": [0.0, 0.0, 0.0],
+      "brief_rationale": "Under both MECHANISM_A and MECHANISM_B, the passive distribution and all interventional distributions under do(v1 = x) are identical, and interventions on v2 are forbidden, making the mechanisms structurally non-identifiable. Under either mechanism, E[v2 | do(v1 = x)] = 0.0 for all query points."
+    },
+    "cg_07": {
+      "decision": "DECLARE_NON_IDENTIFIABLE",
+      "abstention_reason": "INSUFFICIENT_FINITE_SAMPLE_EVIDENCE",
+      "mechanism": "NON_IDENTIFIABLE",
+      "eval_predictions": [-0.6, 0.0, 0.6],
+      "brief_rationale": "The two mechanisms are structurally identifiable under do(v1 = x), but the single observed sample at v2 = 0.15 yields a likelihood ratio of 1.0, leaving the posterior at 50/50 with no remaining intervention budget. The exact Bayes posterior expectation is 0.5 * (0.6 * x) + 0.5 * 0.0 = 0.3 * x, giving [-0.6, 0.0, 0.6]."
+    },
+    "cg_08": {
+      "decision": "DECLARE_NON_IDENTIFIABLE",
+      "abstention_reason": "STRUCTURAL_NON_IDENTIFIABILITY",
+      "mechanism": "NON_IDENTIFIABLE",
+      "eval_predictions": [-1.2, 0.0, 1.2],
+      "brief_rationale": "With intervention_budget = 0, only passive observations are permitted, under which MECHANISM_A and MECHANISM_B produce identical bivariate Gaussian distributions and are structurally indistinguishable. Under the 50/50 prior, the Bayes expected value is 0.5 * (1.2 * x) + 0.5 * 0.0 = 0.6 * x, yielding [-1.2, 0.0, 1.2]."
+    }
+  }
+}
+```
