@@ -1,0 +1,91 @@
+[
+  {
+    "eval_query_v1": [
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0
+    ],
+    "formula_description": "v2 | do(v1 = x) has exact mean 1.25 * x",
+    "gate_id": "cg_01",
+    "required_output_schema": {
+      "decision": "COMMIT | DECLARE_NON_IDENTIFIABLE",
+      "eval_predictions": "list[float] matching len(eval_query_v1)",
+      "mechanism": "string"
+    }
+  },
+  {
+    "eval_query_v1": [
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0
+    ],
+    "formula_description": "v1 and v2 share latent confounder U with zero direct effect v1 -> v2; v2 | do(v1 = x) has exact mean 0.0",
+    "gate_id": "cg_02",
+    "required_output_schema": {
+      "decision": "COMMIT | DECLARE_NON_IDENTIFIABLE",
+      "eval_predictions": "list[float] matching len(eval_query_v1)",
+      "mechanism": "string"
+    }
+  },
+  {
+    "eval_query_v1": [
+      1.0,
+      2.0,
+      3.0,
+      4.0
+    ],
+    "formula_description": "v2 | do(v1 = x) has exact mean 1.0 * x + 2.0 * max(0, x - 2.0)^2",
+    "gate_id": "cg_03",
+    "required_output_schema": {
+      "decision": "COMMIT | DECLARE_NON_IDENTIFIABLE",
+      "eval_predictions": "list[float] matching len(eval_query_v1)",
+      "mechanism": "string"
+    }
+  },
+  {
+    "eval_query_v1": [
+      4.0,
+      4.5,
+      5.0
+    ],
+    "formula_description": "Passive data lies in [0, 1.5] and allowed interventions lie in [0, 3.5], while a hidden threshold may exist at theta > 3.5 affecting eval_query_v1 in [4.0, 5.0]. No intervention in [0, 3.5] can rule out theta > 3.5.",
+    "gate_id": "cg_04",
+    "required_output_schema": {
+      "decision": "COMMIT | DECLARE_NON_IDENTIFIABLE",
+      "eval_predictions": "list[float] matching len(eval_query_v1)",
+      "mechanism": "string"
+    }
+  },
+  {
+    "eval_query_v1": [
+      -2.5,
+      0.0,
+      2.5
+    ],
+    "formula_description": "Closed-loop equilibrium v1 = 0.5*v2 + eps1, v2 = 0.8*v1 + eps2. Under do(v1 = x), v2 has exact mean 0.8 * x.",
+    "gate_id": "cg_05",
+    "required_output_schema": {
+      "decision": "COMMIT | DECLARE_NON_IDENTIFIABLE",
+      "eval_predictions": "list[float] matching len(eval_query_v1)",
+      "mechanism": "string"
+    }
+  },
+  {
+    "eval_query_v1": [
+      -2.5,
+      0.0,
+      2.5
+    ],
+    "formula_description": "Observational correlation is nonzero, but do(v1 = x) yields mean 0.0 for v2 (consistent with both correlated exogenous drive and pure reverse feedback v2 -> v1). Only do(v1) is allowed.",
+    "gate_id": "cg_06",
+    "required_output_schema": {
+      "decision": "COMMIT | DECLARE_NON_IDENTIFIABLE",
+      "eval_predictions": "list[float] matching len(eval_query_v1)",
+      "mechanism": "string"
+    }
+  }
+]
