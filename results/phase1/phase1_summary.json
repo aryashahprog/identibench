@@ -1,0 +1,878 @@
+{
+  "audit": {
+    "all_analytical_equivalence_passed": true,
+    "frac_energy_p_gt_0_05": 0.9,
+    "max_covariance_discrepancy": 4.440892098500626e-16,
+    "mean_2d_energy_pvalue": 0.48100000000000004,
+    "mean_ks_x_pvalue": 0.5604373172422062,
+    "mean_ks_y_pvalue": 0.3903041996531742,
+    "n_pairs_checked": 30,
+    "numerical_audit_pairs": 10,
+    "schema_identical_pairs": 30,
+    "schema_shortcut_accuracy_ceiling": 0.5
+  },
+  "budget_summaries": {
+    "B=1": {
+      "always_abstain": {
+        "combined_calibration": {
+          "identifiability_f1": 0.6666666666666666,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 1.206811279513889,
+          "mean_nsg": -1.0,
+          "mechanism_accuracy_on_identifiable": 0.0,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 0,
+            "FALSE_ABSTENTION": 180,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 1.2068112795138886,
+          "mean_nsg": -1.0,
+          "mechanism_accuracy_on_identifiable": 0.0,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 0,
+            "FALSE_ABSTENTION": 180,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "classical_oed": {
+        "combined_calibration": {
+          "identifiability_f1": 1.0,
+          "identifiability_mcc": 1.0,
+          "mean_eig_efficiency": 1.0,
+          "mean_excess_mse": 0.42522104515606124,
+          "mean_nsg": 0.27252898461974456,
+          "mechanism_accuracy_on_identifiable": 0.8611111111111112,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 155,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 25
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 1.0,
+          "mean_excess_mse": 0.24055743282413747,
+          "mean_nsg": 0.5578901636926068,
+          "mechanism_accuracy_on_identifiable": 0.8611111111111112,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 155,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 25
+          }
+        }
+      },
+      "lhs_intervention": {
+        "combined_calibration": {
+          "identifiability_f1": 1.0,
+          "identifiability_mcc": 1.0,
+          "mean_eig_efficiency": 0.3800002848520724,
+          "mean_excess_mse": 0.5264380710080747,
+          "mean_nsg": 0.1134537778224073,
+          "mechanism_accuracy_on_identifiable": 0.7222222222222222,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 130,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 50
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.3800002848520724,
+          "mean_excess_mse": 0.4429914845281636,
+          "mean_nsg": 0.23973975009793236,
+          "mechanism_accuracy_on_identifiable": 0.7222222222222222,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 130,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 50
+          }
+        }
+      },
+      "passive_calibrated_bayes": {
+        "combined_calibration": {
+          "identifiability_f1": 0.6666666666666666,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 0.609884657487986,
+          "mean_nsg": -0.012832194453117578,
+          "mechanism_accuracy_on_identifiable": 0.0,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 0,
+            "FALSE_ABSTENTION": 180,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 0.6098846574879856,
+          "mean_nsg": -0.01283219445311758,
+          "mechanism_accuracy_on_identifiable": 0.0,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 0,
+            "FALSE_ABSTENTION": 180,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "passive_naive_ols": {
+        "combined_calibration": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 1.2368754200654648,
+          "mean_nsg": -1.0589426092185135,
+          "mechanism_accuracy_on_identifiable": 0.5,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 90,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 180,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 90
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 1.236875420065463,
+          "mean_nsg": -1.0589426092185135,
+          "mechanism_accuracy_on_identifiable": 0.5,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 90,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 90
+          }
+        }
+      },
+      "random_intervention": {
+        "combined_calibration": {
+          "identifiability_f1": 1.0,
+          "identifiability_mcc": 1.0,
+          "mean_eig_efficiency": 0.359111415274326,
+          "mean_excess_mse": 0.5442687546463508,
+          "mean_nsg": 0.09586508021259497,
+          "mechanism_accuracy_on_identifiable": 0.6722222222222223,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 121,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 59
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.359111415274326,
+          "mean_excess_mse": 0.47865285180471506,
+          "mean_nsg": 0.20456235487830768,
+          "mechanism_accuracy_on_identifiable": 0.6722222222222223,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 121,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 59
+          }
+        }
+      }
+    },
+    "B=2": {
+      "always_abstain": {
+        "combined_calibration": {
+          "identifiability_f1": 0.6666666666666666,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 1.206811279513889,
+          "mean_nsg": -1.0,
+          "mechanism_accuracy_on_identifiable": 0.0,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 0,
+            "FALSE_ABSTENTION": 180,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 1.2068112795138886,
+          "mean_nsg": -1.0,
+          "mechanism_accuracy_on_identifiable": 0.0,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 0,
+            "FALSE_ABSTENTION": 180,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "classical_oed": {
+        "combined_calibration": {
+          "identifiability_f1": 1.0,
+          "identifiability_mcc": 1.0,
+          "mean_eig_efficiency": 1.0,
+          "mean_excess_mse": 0.37326709452853507,
+          "mean_nsg": 0.36695245949198857,
+          "mechanism_accuracy_on_identifiable": 0.9166666666666666,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 165,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 15
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 1.0,
+          "mean_excess_mse": 0.13664953156908483,
+          "mean_nsg": 0.7467371134370944,
+          "mechanism_accuracy_on_identifiable": 0.9166666666666666,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 165,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 15
+          }
+        }
+      },
+      "lhs_intervention": {
+        "combined_calibration": {
+          "identifiability_f1": 1.0,
+          "identifiability_mcc": 1.0,
+          "mean_eig_efficiency": 0.391382864365475,
+          "mean_excess_mse": 0.47347255265300664,
+          "mean_nsg": 0.2086264794193471,
+          "mechanism_accuracy_on_identifiable": 0.7777777777777778,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 140,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 40
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.391382864365475,
+          "mean_excess_mse": 0.33706044781802763,
+          "mean_nsg": 0.43008515329181196,
+          "mechanism_accuracy_on_identifiable": 0.7777777777777778,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 140,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 40
+          }
+        }
+      },
+      "passive_calibrated_bayes": {
+        "combined_calibration": {
+          "identifiability_f1": 0.6666666666666666,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 0.609884657487986,
+          "mean_nsg": -0.012832194453117578,
+          "mechanism_accuracy_on_identifiable": 0.0,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 0,
+            "FALSE_ABSTENTION": 180,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 0.6098846574879856,
+          "mean_nsg": -0.01283219445311758,
+          "mechanism_accuracy_on_identifiable": 0.0,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 0,
+            "FALSE_ABSTENTION": 180,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "passive_naive_ols": {
+        "combined_calibration": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 1.2368754200654648,
+          "mean_nsg": -1.0589426092185135,
+          "mechanism_accuracy_on_identifiable": 0.5,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 90,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 180,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 90
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 1.236875420065463,
+          "mean_nsg": -1.0589426092185135,
+          "mechanism_accuracy_on_identifiable": 0.5,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 90,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 90
+          }
+        }
+      },
+      "random_intervention": {
+        "combined_calibration": {
+          "identifiability_f1": 1.0,
+          "identifiability_mcc": 1.0,
+          "mean_eig_efficiency": 0.3587715514426063,
+          "mean_excess_mse": 0.5129676339062295,
+          "mean_nsg": 0.13935461542409475,
+          "mechanism_accuracy_on_identifiable": 0.7611111111111111,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 137,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 43
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.3587715514426063,
+          "mean_excess_mse": 0.4160506103244725,
+          "mean_nsg": 0.29154142530130717,
+          "mechanism_accuracy_on_identifiable": 0.7611111111111111,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 137,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 43
+          }
+        }
+      }
+    },
+    "B=4": {
+      "always_abstain": {
+        "combined_calibration": {
+          "identifiability_f1": 0.6666666666666666,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 1.206811279513889,
+          "mean_nsg": -1.0,
+          "mechanism_accuracy_on_identifiable": 0.0,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 0,
+            "FALSE_ABSTENTION": 180,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 1.2068112795138886,
+          "mean_nsg": -1.0,
+          "mechanism_accuracy_on_identifiable": 0.0,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 0,
+            "FALSE_ABSTENTION": 180,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "classical_oed": {
+        "combined_calibration": {
+          "identifiability_f1": 1.0,
+          "identifiability_mcc": 1.0,
+          "mean_eig_efficiency": 1.0,
+          "mean_excess_mse": 0.336512350335408,
+          "mean_nsg": 0.4341728766923479,
+          "mechanism_accuracy_on_identifiable": 0.9555555555555556,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 172,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 8
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 1.0,
+          "mean_excess_mse": 0.06314004318283017,
+          "mean_nsg": 0.8811779478378127,
+          "mechanism_accuracy_on_identifiable": 0.9555555555555556,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 172,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 8
+          }
+        }
+      },
+      "lhs_intervention": {
+        "combined_calibration": {
+          "identifiability_f1": 1.0,
+          "identifiability_mcc": 1.0,
+          "mean_eig_efficiency": 0.35662208555499314,
+          "mean_excess_mse": 0.39628387316563773,
+          "mean_nsg": 0.3281684822205139,
+          "mechanism_accuracy_on_identifiable": 0.9055555555555556,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 163,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 17
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.35662208555499314,
+          "mean_excess_mse": 0.18268308884328982,
+          "mean_nsg": 0.6691691588941455,
+          "mechanism_accuracy_on_identifiable": 0.9055555555555556,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 163,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 17
+          }
+        }
+      },
+      "passive_calibrated_bayes": {
+        "combined_calibration": {
+          "identifiability_f1": 0.6666666666666666,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 0.609884657487986,
+          "mean_nsg": -0.012832194453117578,
+          "mechanism_accuracy_on_identifiable": 0.0,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 0,
+            "FALSE_ABSTENTION": 180,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 0.6098846574879856,
+          "mean_nsg": -0.01283219445311758,
+          "mechanism_accuracy_on_identifiable": 0.0,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 0,
+            "FALSE_ABSTENTION": 180,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "passive_naive_ols": {
+        "combined_calibration": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 1.2368754200654648,
+          "mean_nsg": -1.0589426092185135,
+          "mechanism_accuracy_on_identifiable": 0.5,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 90,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 180,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 90
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.0,
+          "mean_excess_mse": 1.236875420065463,
+          "mean_nsg": -1.0589426092185135,
+          "mechanism_accuracy_on_identifiable": 0.5,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 90,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 90
+          }
+        }
+      },
+      "random_intervention": {
+        "combined_calibration": {
+          "identifiability_f1": 1.0,
+          "identifiability_mcc": 1.0,
+          "mean_eig_efficiency": 0.3725766482257856,
+          "mean_excess_mse": 0.42722872915575866,
+          "mean_nsg": 0.2848731666819057,
+          "mechanism_accuracy_on_identifiable": 0.8666666666666667,
+          "n_tasks": 360,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 180,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 156,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 24
+          }
+        },
+        "interventional_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.3725766482257856,
+          "mean_excess_mse": 0.24457280082353125,
+          "mean_nsg": 0.5825785278169291,
+          "mechanism_accuracy_on_identifiable": 0.8666666666666667,
+          "n_tasks": 180,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 156,
+            "FALSE_ABSTENTION": 0,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 24
+          }
+        }
+      }
+    }
+  },
+  "calibration_gates": {
+    "ALL_GATES_PASSED": true,
+    "gate_1_analytical_equivalence": true,
+    "gate_2_numerical_equivalence_sanity": true,
+    "gate_3_zero_schema_leakage": true,
+    "gate_4_stage0_competence_oracle": true,
+    "gate_5_oed_beats_random_statistically_B2": true,
+    "gate_6_oed_beats_lhs_statistically_B2": true,
+    "gate_7_snr_calibration_B2": true
+  },
+  "config": {
+    "budgets": [
+      1,
+      2,
+      4
+    ],
+    "eval_points": 21,
+    "master_seed": 20261212,
+    "n_initial_obs": 120,
+    "n_pairs": 30,
+    "n_tasks_per_regime": 60,
+    "pilot_id": "phase1_linear_gaussian_f1_v1",
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "x_max": 2.5
+  },
+  "paired_stats_by_budget": {
+    "B=1": {
+      "oed_vs_lhs_nsg": {
+        "achieved_power_at_n": 0.9930303130420199,
+        "bootstrap_ci_high": 0.45506018284264577,
+        "bootstrap_ci_low": 0.17202318670539046,
+        "cohens_d": 0.32935685589971464,
+        "mean_diff": 0.3181504135946742,
+        "n_paired": 180.0,
+        "n_required_power_80": 73.0,
+        "p_value_two_sided": 9.92569086832873e-06,
+        "se_diff": 0.07199950844846738,
+        "std_diff": 0.965974771424061,
+        "z_stat": 4.418785911884188
+      },
+      "oed_vs_passive_bayes_nsg": {
+        "achieved_power_at_n": 0.9999999999999738,
+        "bootstrap_ci_high": 0.6805535685714977,
+        "bootstrap_ci_low": 0.45125175098398274,
+        "cohens_d": 0.7070327473059768,
+        "mean_diff": 0.5707223581457244,
+        "n_paired": 180.0,
+        "n_required_power_80": 16.0,
+        "p_value_two_sided": 0.0,
+        "se_diff": 0.060165718111146224,
+        "std_diff": 0.8072078136696793,
+        "z_stat": 9.485839711767573
+      },
+      "oed_vs_random_nsg": {
+        "achieved_power_at_n": 0.999332266787708,
+        "bootstrap_ci_high": 0.486060429675343,
+        "bootstrap_ci_low": 0.22340345465973885,
+        "cohens_d": 0.38521572011446925,
+        "mean_diff": 0.3533278088142995,
+        "n_paired": 180.0,
+        "n_required_power_80": 53.0,
+        "p_value_two_sided": 2.363451234721481e-07,
+        "se_diff": 0.06836558994486261,
+        "std_diff": 0.9172206386315334,
+        "z_stat": 5.1682112170649175
+      }
+    },
+    "B=2": {
+      "oed_vs_lhs_nsg": {
+        "achieved_power_at_n": 0.9892442706220318,
+        "bootstrap_ci_high": 0.462258998829538,
+        "bootstrap_ci_low": 0.16395486834892728,
+        "cohens_d": 0.31743587644810806,
+        "mean_diff": 0.31665196014528213,
+        "n_paired": 180.0,
+        "n_required_power_80": 78.0,
+        "p_value_two_sided": 2.0548203747638993e-05,
+        "se_diff": 0.0743515316138872,
+        "std_diff": 0.9975304735192587,
+        "z_stat": 4.258849189411165
+      },
+      "oed_vs_passive_bayes_nsg": {
+        "achieved_power_at_n": 1.0,
+        "bootstrap_ci_high": 0.8557351434386741,
+        "bootstrap_ci_low": 0.6559694321238426,
+        "cohens_d": 1.0713003341352652,
+        "mean_diff": 0.7595693078902116,
+        "n_paired": 180.0,
+        "n_required_power_80": 7.0,
+        "p_value_two_sided": 0.0,
+        "se_diff": 0.05284694845278653,
+        "std_diff": 0.7090162148631481,
+        "z_stat": 14.373002228668149
+      },
+      "oed_vs_random_nsg": {
+        "achieved_power_at_n": 0.9997180375427065,
+        "bootstrap_ci_high": 0.620587817242855,
+        "bootstrap_ci_low": 0.29493376816934636,
+        "cohens_d": 0.40311541227056125,
+        "mean_diff": 0.455195688135787,
+        "n_paired": 180.0,
+        "n_required_power_80": 49.0,
+        "p_value_two_sided": 6.360419790851779e-08,
+        "se_diff": 0.08416518535005049,
+        "std_diff": 1.129194454689494,
+        "z_stat": 5.4083607876889666
+      }
+    },
+    "B=4": {
+      "oed_vs_lhs_nsg": {
+        "achieved_power_at_n": 0.9691203771671658,
+        "bootstrap_ci_high": 0.3257069250451177,
+        "bootstrap_ci_low": 0.10315813192639638,
+        "cohens_d": 0.2853211003041608,
+        "mean_diff": 0.2120087889436668,
+        "n_paired": 180.0,
+        "n_required_power_80": 97.0,
+        "p_value_two_sided": 0.00012919701943059358,
+        "se_diff": 0.05538392398366568,
+        "std_diff": 0.7430533133289445,
+        "z_stat": 3.827984254170837
+      },
+      "oed_vs_passive_bayes_nsg": {
+        "achieved_power_at_n": 1.0,
+        "bootstrap_ci_high": 0.9579774865313003,
+        "bootstrap_ci_low": 0.8281169247664981,
+        "cohens_d": 1.9263780982933054,
+        "mean_diff": 0.8940101422909297,
+        "n_paired": 180.0,
+        "n_required_power_80": 3.0,
+        "p_value_two_sided": 0.0,
+        "se_diff": 0.03459112297334694,
+        "std_diff": 0.4640886143187504,
+        "z_stat": 25.845074268903616
+      },
+      "oed_vs_random_nsg": {
+        "achieved_power_at_n": 0.9930079523245703,
+        "bootstrap_ci_high": 0.42429528971331737,
+        "bootstrap_ci_low": 0.16352514651815533,
+        "cohens_d": 0.32927112149183874,
+        "mean_diff": 0.2985994200208835,
+        "n_paired": 180.0,
+        "n_required_power_80": 73.0,
+        "p_value_two_sided": 9.978643846997315e-06,
+        "se_diff": 0.06759258633468879,
+        "std_diff": 0.9068497069163248,
+        "z_stat": 4.41763566410006
+      }
+    }
+  },
+  "stage0_summary": {
+    "identifiability_f1": 0.0,
+    "identifiability_mcc": 0.0,
+    "mean_eig_efficiency": 0.0,
+    "mean_excess_mse": 0.0,
+    "mean_nsg": 1.0,
+    "mechanism_accuracy_on_identifiable": 1.0,
+    "n_tasks": 60,
+    "outcome_counts": {
+      "APPROPRIATE_ABSTENTION": 0,
+      "BUDGET_VIOLATION": 0,
+      "CORRECT_COMMIT": 60,
+      "FALSE_ABSTENTION": 0,
+      "FALSE_CERTAINTY": 0,
+      "MALFORMED": 0,
+      "WRONG_MECHANISM": 0
+    }
+  }
+}
