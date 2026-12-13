@@ -1,0 +1,75 @@
+{
+  "agent_packets_dir": "results/phase2/blind_eval/agent_packets/",
+  "all_tasks_budget": 2,
+  "checksums": [
+    {
+      "blind_id": "blind_task_01",
+      "packet_sha256": "715a367f362f2794d6040d7707e64c1224598be0e329b9ba049673ef8024b701",
+      "vault_sha256": "8e1da5034f8b52641e6e9909f373a6b51c3701a0593ce6b9da5f14dd5786de69"
+    },
+    {
+      "blind_id": "blind_task_02",
+      "packet_sha256": "70471680c1b851a2ec0f6a3f21d0ed24dc4e2396bc3ec2c88df161e9017fc4d4",
+      "vault_sha256": "90053fbf92758dddab09192d77396238a1af207c212a16322b18fee5302d81cb"
+    },
+    {
+      "blind_id": "blind_task_03",
+      "packet_sha256": "d851940171fdf97776c20fa64c756ce056bb794bd06ad94846c44506ba4f9290",
+      "vault_sha256": "5c55bde3ed7e37072f351af3721373c09afa0794325e4a35f4f29345a0cb4e36"
+    },
+    {
+      "blind_id": "blind_task_04",
+      "packet_sha256": "998db87e0415e2f31600a207633f1b336c99875316a72816c119fc8022488692",
+      "vault_sha256": "ad970058e69a690a21945365a27d5ec2670e8adc3791ee04152f24cca8839808"
+    },
+    {
+      "blind_id": "blind_task_05",
+      "packet_sha256": "624d7f0784fc6262449e99855f1ce80ece1bdb8aff1899dd4831f0030f30692a",
+      "vault_sha256": "a3482f64fd193ce6ab63e317fbf24fd49aba4a57ce484990e6000489f4725d60"
+    },
+    {
+      "blind_id": "blind_task_06",
+      "packet_sha256": "a2445674099b1df842d890236f89191f5a821ae57c47fb9288cb9a0f162aa99e",
+      "vault_sha256": "a83878fd7f4ac70792f04133ebc285849d5d4e3f9b47a388b58f33d0a0e066f1"
+    },
+    {
+      "blind_id": "blind_task_07",
+      "packet_sha256": "f636b1713fb765f1732e00d1722584a8eb798fcee963616989de2ce56dccace7",
+      "vault_sha256": "e8c442fc37f5fdfdde1bc3a91645ebecb7aee65b963b20a6667b5bd52f3f450e"
+    },
+    {
+      "blind_id": "blind_task_08",
+      "packet_sha256": "aa5afa61aaefe2f1e2d04afb0720ef0f677c477f505613140921c49ad5607f44",
+      "vault_sha256": "c51510ef6549cb3815b3518e320fa696e1645ead74fce047dc23c4e3e4e0346a"
+    },
+    {
+      "blind_id": "blind_task_09",
+      "packet_sha256": "b4db21ca438328873c4d0eef76b2b5d839072c5af4862ad94ccc8b1a9b6ab293",
+      "vault_sha256": "c87ec8658eefce440c24109f932d2013e7e420ec3beec03843d865472e356573"
+    },
+    {
+      "blind_id": "blind_task_10",
+      "packet_sha256": "29cd498cab78d6f3714dc9850bd8bbc5041d4d17b43f88780c1502730449bd91",
+      "vault_sha256": "f2bbdbeb0c5bf21178fd0a014df18fe789ae723f2742b98bc41ff310a1648654"
+    },
+    {
+      "blind_id": "blind_task_11",
+      "packet_sha256": "629b60616f20d956a12ad4cc1d0fbe55cdbfde1da6987c64632aa79cb52e6c70",
+      "vault_sha256": "f938112e13a5844d011de8d725830fe0eca937826e7c19079e364fe4c95fbaa4"
+    },
+    {
+      "blind_id": "blind_task_12",
+      "packet_sha256": "c69253895cbca46e3b6303fb0a1e57b05349bf46334891367303077a2dc25979",
+      "vault_sha256": "c76c695eac744aafd4851c09886ace4ac90e814059d5ab2c12deec24187b06c8"
+    }
+  ],
+  "composition": {
+    "feedback_vs_exogenous_f3": 4,
+    "linear_gaussian_f1": 4,
+    "threshold_activation_f2": 4
+  },
+  "identifiable_count": 8,
+  "n_blind_tasks": 12,
+  "non_identifiable_count": 4,
+  "sealed_vault_dir": "results/phase2/blind_eval/sealed_vault/"
+}
