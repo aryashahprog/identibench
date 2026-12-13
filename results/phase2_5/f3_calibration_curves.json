@@ -1,0 +1,611 @@
+{
+  "B=2": {
+    "cluster_paired_stats": {
+      "agnostic_qbc_vs_lhs": {
+        "achieved_power_at_clusters": 0.9980690172169893,
+        "cluster_bootstrap_ci_high": 1.6866439703374125,
+        "cluster_bootstrap_ci_low": 0.7671295793160287,
+        "cluster_se_diff": 0.24466042040641864,
+        "cluster_std_diff": 1.3400603118529275,
+        "clusters_required_power_80": 12.0,
+        "cohens_d_cluster": 0.900903455761072,
+        "df": 29.0,
+        "mean_diff": 1.2072649658765622,
+        "n_clusters": 30.0,
+        "n_total_trials": 60.0,
+        "p_value_two_sided": 3.0435607713339648e-05,
+        "t_stat": 4.934451448546966
+      },
+      "agnostic_qbc_vs_random": {
+        "achieved_power_at_clusters": 0.990592773910936,
+        "cluster_bootstrap_ci_high": 1.853104188079868,
+        "cluster_bootstrap_ci_low": 0.7366155789526104,
+        "cluster_se_diff": 0.28800972028419203,
+        "cluster_std_diff": 1.5774942058040518,
+        "clusters_required_power_80": 15.0,
+        "cohens_d_cluster": 0.8023070511654876,
+        "df": 29.0,
+        "mean_diff": 1.2656347244892916,
+        "n_clusters": 30.0,
+        "n_total_trials": 60.0,
+        "p_value_two_sided": 0.00013588529813616217,
+        "t_stat": 4.39441669968789
+      },
+      "oracle_f3_vs_agnostic_qbc": {
+        "achieved_power_at_clusters": 0.2617645653311327,
+        "cluster_bootstrap_ci_high": 0.05206037523273752,
+        "cluster_bootstrap_ci_low": -0.6811493515768633,
+        "cluster_se_diff": 0.19478673227681748,
+        "cluster_std_diff": 1.0668908717073255,
+        "clusters_required_power_80": 121.0,
+        "cohens_d_cluster": -0.25693935804433127,
+        "df": 29.0,
+        "mean_diff": -0.2741262556798372,
+        "n_clusters": 30.0,
+        "n_total_trials": 60.0,
+        "p_value_two_sided": 0.16996243533592925,
+        "t_stat": -1.407314823117767
+      }
+    },
+    "summaries": {
+      "agnostic_lhs": {
+        "combined_calibration": {
+          "identifiability_f1": 0.7160493827160493,
+          "identifiability_mcc": 0.3267320196065356,
+          "mean_eig_efficiency": 0.2515531083752325,
+          "mean_excess_mse": 0.7193027084569515,
+          "mean_nsg": -0.7061652167657413,
+          "mechanism_accuracy_on_identifiable": 0.26666666666666666,
+          "n_tasks": 120,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 58,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 16,
+            "FALSE_ABSTENTION": 44,
+            "FALSE_CERTAINTY": 2,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "identifiable_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.503106216750465,
+          "mean_excess_mse": 1.3846217718354368,
+          "mean_nsg": -2.1229740343802934,
+          "mechanism_accuracy_on_identifiable": 0.26666666666666666,
+          "n_tasks": 60,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 16,
+            "FALSE_ABSTENTION": 44,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "agnostic_qbc_oed": {
+        "combined_calibration": {
+          "identifiability_f1": 0.7746478873239437,
+          "identifiability_mcc": 0.5016020547300131,
+          "mean_eig_efficiency": 0.5,
+          "mean_excess_mse": 0.4563061356578154,
+          "mean_nsg": -0.2711155652289365,
+          "mechanism_accuracy_on_identifiable": 0.55,
+          "n_tasks": 120,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 55,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 33,
+            "FALSE_ABSTENTION": 27,
+            "FALSE_CERTAINTY": 5,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "identifiable_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 1.0,
+          "mean_excess_mse": 0.821945538892758,
+          "mean_nsg": -0.9157090685037316,
+          "mechanism_accuracy_on_identifiable": 0.55,
+          "n_tasks": 60,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 33,
+            "FALSE_ABSTENTION": 27,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "agnostic_random": {
+        "combined_calibration": {
+          "identifiability_f1": 0.7006369426751591,
+          "identifiability_mcc": 0.2752286038943148,
+          "mean_eig_efficiency": 0.25233995074791815,
+          "mean_excess_mse": 0.9255213107634419,
+          "mean_nsg": -2.0275911989784445,
+          "mechanism_accuracy_on_identifiable": 0.3,
+          "n_tasks": 120,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 55,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 18,
+            "FALSE_ABSTENTION": 42,
+            "FALSE_CERTAINTY": 5,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "identifiable_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.5046799014958363,
+          "mean_excess_mse": 1.4132601416686592,
+          "mean_nsg": -2.1813437929930233,
+          "mechanism_accuracy_on_identifiable": 0.3,
+          "n_tasks": 60,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 18,
+            "FALSE_ABSTENTION": 42,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "oracle_class_oed_f3": {
+        "combined_calibration": {
+          "identifiability_f1": 0.7866666666666666,
+          "identifiability_mcc": 0.5388602512436507,
+          "mean_eig_efficiency": 0.5,
+          "mean_excess_mse": 0.4938870717485601,
+          "mean_nsg": -0.12425499714180897,
+          "mechanism_accuracy_on_identifiable": 0.48333333333333334,
+          "n_tasks": 120,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 59,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 29,
+            "FALSE_ABSTENTION": 31,
+            "FALSE_CERTAINTY": 1,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "identifiable_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 1.0,
+          "mean_excess_mse": 0.9720146313742531,
+          "mean_nsg": -1.1898353241835689,
+          "mechanism_accuracy_on_identifiable": 0.48333333333333334,
+          "n_tasks": 60,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 29,
+            "FALSE_ABSTENTION": 31,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      }
+    }
+  },
+  "B=4": {
+    "cluster_paired_stats": {
+      "agnostic_qbc_vs_lhs": {
+        "achieved_power_at_clusters": 0.9745812666439323,
+        "cluster_bootstrap_ci_high": 1.4539699164230202,
+        "cluster_bootstrap_ci_low": 0.5178795752295545,
+        "cluster_se_diff": 0.24319064761488512,
+        "cluster_std_diff": 1.332010034729625,
+        "clusters_required_power_80": 17.0,
+        "cohens_d_cluster": 0.7299459894361018,
+        "df": 29.0,
+        "mean_diff": 0.9722953827395325,
+        "n_clusters": 30.0,
+        "n_total_trials": 60.0,
+        "p_value_two_sided": 0.0004021563960677149,
+        "t_stat": 3.9980788417458064
+      },
+      "agnostic_qbc_vs_random": {
+        "achieved_power_at_clusters": 0.9911287402127928,
+        "cluster_bootstrap_ci_high": 1.6006789403422785,
+        "cluster_bootstrap_ci_low": 0.6261065531371822,
+        "cluster_se_diff": 0.24830130036825804,
+        "cluster_std_diff": 1.3600022326956074,
+        "clusters_required_power_80": 14.0,
+        "cohens_d_cluster": 0.8062800661268466,
+        "df": 29.0,
+        "mean_diff": 1.0965426901104733,
+        "n_clusters": 30.0,
+        "n_total_trials": 60.0,
+        "p_value_two_sided": 0.00012797239401071174,
+        "t_stat": 4.416177798844309
+      },
+      "oracle_f3_vs_agnostic_qbc": {
+        "achieved_power_at_clusters": 0.6272104256906148,
+        "cluster_bootstrap_ci_high": -0.08653534892313765,
+        "cluster_bootstrap_ci_low": -0.7146249343933617,
+        "cluster_se_diff": 0.1643687302450342,
+        "cluster_std_diff": 0.9002846130368688,
+        "clusters_required_power_80": 44.0,
+        "cohens_d_cluster": -0.43264672633759865,
+        "df": 29.0,
+        "mean_diff": -0.3895051906025131,
+        "n_clusters": 30.0,
+        "n_total_trials": 60.0,
+        "p_value_two_sided": 0.0246723239132225,
+        "t_stat": -2.3697037144586726
+      }
+    },
+    "summaries": {
+      "agnostic_lhs": {
+        "combined_calibration": {
+          "identifiability_f1": 0.7733333333333334,
+          "identifiability_mcc": 0.5003702332976756,
+          "mean_eig_efficiency": 0.2414288850058649,
+          "mean_excess_mse": 0.5613585292231971,
+          "mean_nsg": -0.5022614772682116,
+          "mechanism_accuracy_on_identifiable": 0.4666666666666667,
+          "n_tasks": 120,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 58,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 28,
+            "FALSE_ABSTENTION": 32,
+            "FALSE_CERTAINTY": 2,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "identifiable_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.4828577700117298,
+          "mean_excess_mse": 1.0566947864395995,
+          "mean_nsg": -1.410683940754166,
+          "mechanism_accuracy_on_identifiable": 0.4666666666666667,
+          "n_tasks": 60,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 28,
+            "FALSE_ABSTENTION": 32,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "agnostic_qbc_oed": {
+        "combined_calibration": {
+          "identifiability_f1": 0.8321167883211679,
+          "identifiability_mcc": 0.643016524421848,
+          "mean_eig_efficiency": 0.5,
+          "mean_excess_mse": 0.3228646288633702,
+          "mean_nsg": 0.21297501806585445,
+          "mechanism_accuracy_on_identifiable": 0.6666666666666666,
+          "n_tasks": 120,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 57,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 40,
+            "FALSE_ABSTENTION": 20,
+            "FALSE_CERTAINTY": 3,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "identifiable_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 1.0,
+          "mean_excess_mse": 0.6206839854987424,
+          "mean_nsg": -0.4383885580146336,
+          "mechanism_accuracy_on_identifiable": 0.6666666666666666,
+          "n_tasks": 60,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 40,
+            "FALSE_ABSTENTION": 20,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "agnostic_random": {
+        "combined_calibration": {
+          "identifiability_f1": 0.7581699346405228,
+          "identifiability_mcc": 0.4589913274017581,
+          "mean_eig_efficiency": 0.24506215556852343,
+          "mean_excess_mse": 0.5752837865448159,
+          "mean_nsg": -0.5992523555907955,
+          "mechanism_accuracy_on_identifiable": 0.4166666666666667,
+          "n_tasks": 120,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 58,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 25,
+            "FALSE_ABSTENTION": 35,
+            "FALSE_CERTAINTY": 2,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "identifiable_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.49012431113704685,
+          "mean_excess_mse": 1.0844988400823548,
+          "mean_nsg": -1.534931248125107,
+          "mechanism_accuracy_on_identifiable": 0.4166666666666667,
+          "n_tasks": 60,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 25,
+            "FALSE_ABSTENTION": 35,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "oracle_class_oed_f3": {
+        "combined_calibration": {
+          "identifiability_f1": 0.8055555555555556,
+          "identifiability_mcc": 0.5819143739626463,
+          "mean_eig_efficiency": 0.5,
+          "mean_excess_mse": 0.40949490293949786,
+          "mean_nsg": 0.02357329036262834,
+          "mechanism_accuracy_on_identifiable": 0.5666666666666667,
+          "n_tasks": 120,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 58,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 34,
+            "FALSE_ABSTENTION": 26,
+            "FALSE_CERTAINTY": 2,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "identifiable_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 1.0,
+          "mean_excess_mse": 0.7998405796289453,
+          "mean_nsg": -0.8278937486171469,
+          "mechanism_accuracy_on_identifiable": 0.5666666666666667,
+          "n_tasks": 60,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 34,
+            "FALSE_ABSTENTION": 26,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      }
+    }
+  },
+  "B=8": {
+    "cluster_paired_stats": {
+      "agnostic_qbc_vs_lhs": {
+        "achieved_power_at_clusters": 0.997660096071016,
+        "cluster_bootstrap_ci_high": 1.902194036696887,
+        "cluster_bootstrap_ci_low": 0.8380924872425422,
+        "cluster_se_diff": 0.27590392836310335,
+        "cluster_std_diff": 1.5111880526876111,
+        "clusters_required_power_80": 12.0,
+        "cohens_d_cluster": 0.8897780243683592,
+        "df": 29.0,
+        "mean_diff": 1.3446219199694505,
+        "n_clusters": 30.0,
+        "n_total_trials": 60.0,
+        "p_value_two_sided": 3.605116855493492e-05,
+        "t_stat": 4.873514951189317
+      },
+      "agnostic_qbc_vs_random": {
+        "achieved_power_at_clusters": 0.9989388225887321,
+        "cluster_bootstrap_ci_high": 2.0273405707720777,
+        "cluster_bootstrap_ci_low": 0.929502104309934,
+        "cluster_se_diff": 0.2853861463563932,
+        "cluster_std_diff": 1.5631242995886734,
+        "clusters_required_power_80": 11.0,
+        "cohens_d_cluster": 0.9343751682422157,
+        "df": 29.0,
+        "mean_diff": 1.4605445304116622,
+        "n_clusters": 30.0,
+        "n_total_trials": 60.0,
+        "p_value_two_sided": 1.8283595051317114e-05,
+        "t_stat": 5.117783568189463
+      },
+      "oracle_f3_vs_agnostic_qbc": {
+        "achieved_power_at_clusters": 0.06382690284292564,
+        "cluster_bootstrap_ci_high": 0.1436629328761817,
+        "cluster_bootstrap_ci_low": -0.27155489737054767,
+        "cluster_se_diff": 0.11434382685911619,
+        "cluster_std_diff": 0.6262869328220303,
+        "clusters_required_power_80": 867.0,
+        "cohens_d_cluster": -0.09526907589237822,
+        "df": 29.0,
+        "mean_diff": -0.05966577733342678,
+        "n_clusters": 30.0,
+        "n_total_trials": 60.0,
+        "p_value_two_sided": 0.6057654304448825,
+        "t_stat": -0.5218102189892717
+      }
+    },
+    "summaries": {
+      "agnostic_lhs": {
+        "combined_calibration": {
+          "identifiability_f1": 0.8137931034482759,
+          "identifiability_mcc": 0.6050210080386195,
+          "mean_eig_efficiency": 0.24372021391417234,
+          "mean_excess_mse": 0.4113839758981636,
+          "mean_nsg": 0.04236398323970895,
+          "mechanism_accuracy_on_identifiable": 0.5666666666666667,
+          "n_tasks": 120,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 59,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 34,
+            "FALSE_ABSTENTION": 26,
+            "FALSE_CERTAINTY": 1,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "identifiable_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.4874404278283447,
+          "mean_excess_mse": 0.8107652796074775,
+          "mean_nsg": -0.8712301345244845,
+          "mechanism_accuracy_on_identifiable": 0.5666666666666667,
+          "n_tasks": 60,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 34,
+            "FALSE_ABSTENTION": 26,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "agnostic_qbc_oed": {
+        "combined_calibration": {
+          "identifiability_f1": 0.9193548387096774,
+          "identifiability_mcc": 0.8351913809763262,
+          "mean_eig_efficiency": 0.5,
+          "mean_excess_mse": 0.12539514682364972,
+          "mean_nsg": 0.7084741586160738,
+          "mechanism_accuracy_on_identifiable": 0.8833333333333333,
+          "n_tasks": 120,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 57,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 53,
+            "FALSE_ABSTENTION": 7,
+            "FALSE_CERTAINTY": 3,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "identifiable_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 1.0,
+          "mean_excess_mse": 0.2400863585703654,
+          "mean_nsg": 0.4733917854449659,
+          "mechanism_accuracy_on_identifiable": 0.8833333333333333,
+          "n_tasks": 60,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 53,
+            "FALSE_ABSTENTION": 7,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "agnostic_random": {
+        "combined_calibration": {
+          "identifiability_f1": 0.802721088435374,
+          "identifiability_mcc": 0.5785555946543828,
+          "mean_eig_efficiency": 0.24152301423657457,
+          "mean_excess_mse": 0.4417045920460555,
+          "mean_nsg": -0.04003662309748086,
+          "mechanism_accuracy_on_identifiable": 0.5333333333333333,
+          "n_tasks": 120,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 59,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 32,
+            "FALSE_ABSTENTION": 28,
+            "FALSE_CERTAINTY": 1,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "identifiable_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 0.48304602847314915,
+          "mean_excess_mse": 0.8676316461478438,
+          "mean_nsg": -0.9871527449666964,
+          "mechanism_accuracy_on_identifiable": 0.5333333333333333,
+          "n_tasks": 60,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 32,
+            "FALSE_ABSTENTION": 28,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      },
+      "oracle_class_oed_f3": {
+        "combined_calibration": {
+          "identifiability_f1": 0.9375,
+          "identifiability_mcc": 0.8744746321952062,
+          "mean_eig_efficiency": 0.5,
+          "mean_excess_mse": 0.13006303145507236,
+          "mean_nsg": 0.7068630040557697,
+          "mechanism_accuracy_on_identifiable": 0.8666666666666667,
+          "n_tasks": 120,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 60,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 52,
+            "FALSE_ABSTENTION": 8,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        },
+        "identifiable_only": {
+          "identifiability_f1": 0.0,
+          "identifiability_mcc": 0.0,
+          "mean_eig_efficiency": 1.0,
+          "mean_excess_mse": 0.26012606291014473,
+          "mean_nsg": 0.4137260081115392,
+          "mechanism_accuracy_on_identifiable": 0.8666666666666667,
+          "n_tasks": 60,
+          "outcome_counts": {
+            "APPROPRIATE_ABSTENTION": 0,
+            "BUDGET_VIOLATION": 0,
+            "CORRECT_COMMIT": 52,
+            "FALSE_ABSTENTION": 8,
+            "FALSE_CERTAINTY": 0,
+            "MALFORMED": 0,
+            "WRONG_MECHANISM": 0
+          }
+        }
+      }
+    }
+  }
+}

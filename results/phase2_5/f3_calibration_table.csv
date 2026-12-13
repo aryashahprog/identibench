@@ -1,0 +1,13 @@
+budget,baseline,tier,identifiable_mech_acc,identifiable_mean_nsg,identifiable_mean_excess_mse,mean_eig_efficiency,combined_identifiability_mcc
+B=2,agnostic_random,realistic_agnostic,0.3000,-2.1813,1.4133,0.5047,0.2752
+B=2,agnostic_lhs,realistic_agnostic,0.2667,-2.1230,1.3846,0.5031,0.3267
+B=2,agnostic_qbc_oed,realistic_agnostic,0.5500,-0.9157,0.8219,1.0000,0.5016
+B=2,oracle_class_oed_f3,oracle_class,0.4833,-1.1898,0.9720,1.0000,0.5389
+B=4,agnostic_random,realistic_agnostic,0.4167,-1.5349,1.0845,0.4901,0.4590
+B=4,agnostic_lhs,realistic_agnostic,0.4667,-1.4107,1.0567,0.4829,0.5004
+B=4,agnostic_qbc_oed,realistic_agnostic,0.6667,-0.4384,0.6207,1.0000,0.6430
+B=4,oracle_class_oed_f3,oracle_class,0.5667,-0.8279,0.7998,1.0000,0.5819
+B=8,agnostic_random,realistic_agnostic,0.5333,-0.9872,0.8676,0.4830,0.5786
+B=8,agnostic_lhs,realistic_agnostic,0.5667,-0.8712,0.8108,0.4874,0.6050
+B=8,agnostic_qbc_oed,realistic_agnostic,0.8833,0.4734,0.2401,1.0000,0.8352
+B=8,oracle_class_oed_f3,oracle_class,0.8667,0.4137,0.2601,1.0000,0.8745
