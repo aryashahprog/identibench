@@ -46,3 +46,27 @@
 
 
 
+
+## 2026-12-13 — Six-session Phase 3B preflight blocked before model evaluation
+
+Recovered the original GPT-6.2 and Gemini 4 Neon Stage 0 responses from their still-open isolated subscription chats. Identity-checked their displayed JSON against the prior archive, then ran the unchanged score_stage0_competence.py: both passed 8/8 with zero prediction error. No new responses or retries were generated. See results/phase3a/recovered_originals/recovery_provenance.json.
+
+The original frozen protocol SHA-256 remains 72ad1b05497791cd7cd4ef906edca14e03f14763badcef222e1ab1e3e3daa461. All 12 agent packet hashes and the encrypted vault hash match. Original vault owner UID 501 matches the operator account; mode is 0600. Private keyfile ~/.sdb_operator/vault.key is absent and no configured secret resolves. Tests: 23/24 pass; the malformed-response preservation test errors solely at secret resolution.
+
+Computer control denies Terminal, and Downloads is read-only. Archival and scoring occurred in a byte-identical mirror under the thinking factory research workspace, without modifying protocol or source code. Requested scope is six sessions on case_6218af only. Zero Phase 3B model sessions started; baseline comparison and pilot telemetry replay remain pending the original private key. See results/phase3b/operator_preflight_blocked.json.
+
+## 2026-12-13 — Phase 3B case_6218af six-session pilot completed and stopped for review
+
+The original private key was found at [operator-local-path] (owned by operator, mode 0600) and authenticated the unchanged frozen vault. It was used directly without copying, printing, rotating, or exposing it to evaluated models. All 24/24 tests now pass. All 26 Python source/test files, frozen protocol, vault, and packet hashes match the original Downloads repository.
+
+Completed exactly six fresh isolated subscription-chat sessions: GPT-6.2 and Gemini 4 Neon across passive-only, active B=4, and OED-assisted B=4. Passive: both APPROPRIATE_ABSTENTION. GPT active and OED-assisted: FALSE_CERTAINTY. Gemini active and OED-assisted: APPROPRIATE_ABSTENTION. All three existing classical baselines: APPROPRIATE_ABSTENTION, excess MSE 0. Six sessions, 16 interventions, 22 model response turns; no retries, coaching, paid API calls, malformed responses, or budget violations.
+
+Excess MSE: GPT passive 0.02869636, active 1.2939852373, assisted 2.4427593473; Gemini passive 0.225, active 0.07524686, assisted 0.4974472727. This is one structurally non-identifiable case, not a model ranking. Agent-visible mechanism categories are not full mathematical structural definitions, which limits formal-identifiability interpretation.
+
+Independently verified all six telemetry replays (376 frames), chronological ordering, packet observations to serialized precision, and exact intervention outcome/hypothesis parity. See results/phase3b/case_6218af_review.md and case_6218af_comparison.json. Original Stage 0 responses remain preserved and both gates pass 8/8. Original Downloads path was read-only and Terminal UI denied, so all execution/archival/log updates occurred in this unchanged writable mirror. No additional pilot cases were started.
+
+## 2026-12-13 — Scientific six-session report and public release
+
+Published research/PHASE3B_SIX_SESSION_RESULTS.md and sanitized completed-case data under results/phase3b/public/. The scientific report corrects earlier NSG reference wording: non-identifiable Family 3 scores use an alpha-based surrogate denominator, not measured passive-model error or optimal passive Bayes risk. All original scores and trajectories are preserved. No remaining sessions started.
+
+Private operator archives, raw session logs, browser provenance, answer keys and sealed vaults remain outside this public release. Earlier public answer-bearing files and source ZIP are removed from the current GitHub tree; prior Git history may still retain them. Do not treat published fixtures as a fresh hidden holdout.

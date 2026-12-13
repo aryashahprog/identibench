@@ -89,7 +89,7 @@ Open `results/phase2_5/competence_gate/competence_gate_tasks.json` (6 explicit-f
 
 ### Step 1: Set Operator Passphrase (Operator Terminal Only)
 ```bash
-cd /Users/arya/Downloads/scientific-discovery-benchmark
+cd [operator-local-path]
 export SDB_VAULT_PASSPHRASE="SDB-PILOT-CHANGE-ME-2026"
 ```
 *(To re-freeze with a private custom passphrase before starting, set `SDB_VAULT_PASSPHRASE` to your own secret and run `PYTHONPATH=. python3 experiments/phase25_calibration_and_prep.py` once.)*

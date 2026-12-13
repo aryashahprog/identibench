@@ -19,7 +19,7 @@
 
 ## 2. Exact Reproduction Commands
 
-Run from the repository root (`/Users/arya/Downloads/scientific-discovery-benchmark`):
+Run from the repository root (`[operator-local-path]`):
 
 ```bash
 # 1. Run all automated verification tests (9 tests, ~3.5s on CPU)
