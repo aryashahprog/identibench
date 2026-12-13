@@ -1,0 +1,292 @@
+{
+  "cluster_unit": "pair_id (G = 30 independent matched mechanism pairs)",
+  "nsg_normalization_note": "NSG = 1 - ExcessMSE(method) / ExcessMSE(BayesPassive), where BayesPassive uses the exact 50/50 prior predictor 0.5*beta*x (giving identical positive denominator 0.25*beta^2*E[x^2] for both M1 and M2). NSG=1.0 is Bayes oracle; NSG=0.0 is theoretical passive Bayes ceiling; finite-sample passive Bayes scores -0.0128 due to N_0=120 estimation variance in beta_hat.",
+  "reconciliation_by_budget": {
+    "B=1": {
+      "oed_vs_lhs": {
+        "cluster_robust_G30": {
+          "achieved_power_at_clusters": 0.9968074622238635,
+          "cluster_bootstrap_ci_high": 0.4493760201570698,
+          "cluster_bootstrap_ci_low": 0.1906137241153722,
+          "cluster_se_diff": 0.06666254400551122,
+          "cluster_std_diff": 0.36512579092499287,
+          "clusters_required_power_80": 13.0,
+          "cohens_d_cluster": 0.8713446749096713,
+          "df": 29.0,
+          "mean_diff": 0.3181504135946745,
+          "n_clusters": 30.0,
+          "n_total_trials": 180.0,
+          "p_value_two_sided": 4.7718900210237055e-05,
+          "t_stat": 4.772551338100326
+        },
+        "naive_trial_level_n180": {
+          "achieved_power_at_n": 0.9930303130420199,
+          "bootstrap_ci_high": 0.4574466901764306,
+          "bootstrap_ci_low": 0.17480635087030655,
+          "cohens_d": 0.32935685589971475,
+          "df": 179.0,
+          "mean_diff": 0.31815041359467433,
+          "n_paired": 180.0,
+          "n_required_power_80": 73.0,
+          "p_value_two_sided": 1.7159863019190114e-05,
+          "se_diff": 0.07199950844846738,
+          "std_diff": 0.965974771424061,
+          "t_stat": 4.418785911884189
+        }
+      },
+      "oed_vs_passive_bayes": {
+        "cluster_robust_G30": {
+          "achieved_power_at_clusters": 0.9999999999999051,
+          "cluster_bootstrap_ci_high": 0.6800578141746669,
+          "cluster_bootstrap_ci_low": 0.4527405214685824,
+          "cluster_se_diff": 0.06070906074060213,
+          "cluster_std_diff": 0.3325172201257907,
+          "clusters_required_power_80": 6.0,
+          "cohens_d_cluster": 1.7163693294735862,
+          "df": 29.0,
+          "mean_diff": 0.5707223581457243,
+          "n_clusters": 30.0,
+          "n_total_trials": 180.0,
+          "p_value_two_sided": 2.629720158614925e-10,
+          "t_stat": 9.400941987626997
+        },
+        "naive_trial_level_n180": {
+          "achieved_power_at_n": 0.9999999999999738,
+          "bootstrap_ci_high": 0.6809350958063032,
+          "bootstrap_ci_low": 0.44850013934331556,
+          "cohens_d": 0.7070327473059766,
+          "df": 179.0,
+          "mean_diff": 0.5707223581457244,
+          "n_paired": 180.0,
+          "n_required_power_80": 16.0,
+          "p_value_two_sided": 1.5075868638357087e-17,
+          "se_diff": 0.06016571811114624,
+          "std_diff": 0.8072078136696794,
+          "t_stat": 9.485839711767571
+        }
+      },
+      "oed_vs_random": {
+        "cluster_robust_G30": {
+          "achieved_power_at_clusters": 0.9999898168103883,
+          "cluster_bootstrap_ci_high": 0.4615312264551096,
+          "cluster_bootstrap_ci_low": 0.24789832696947778,
+          "cluster_se_diff": 0.05602983507218143,
+          "cluster_std_diff": 0.30688804562327865,
+          "clusters_required_power_80": 8.0,
+          "cohens_d_cluster": 1.1513247708841288,
+          "df": 29.0,
+          "mean_diff": 0.35332780881429937,
+          "n_clusters": 30.0,
+          "n_total_trials": 180.0,
+          "p_value_two_sided": 6.902838573335146e-07,
+          "t_stat": 6.306065480277044
+        },
+        "naive_trial_level_n180": {
+          "achieved_power_at_n": 0.999332266787708,
+          "bootstrap_ci_high": 0.4879252685276597,
+          "bootstrap_ci_low": 0.21744478268203918,
+          "cohens_d": 0.3852157201144692,
+          "df": 179.0,
+          "mean_diff": 0.3533278088142994,
+          "n_paired": 180.0,
+          "n_required_power_80": 53.0,
+          "p_value_two_sided": 6.270235859783754e-07,
+          "se_diff": 0.06836558994486261,
+          "std_diff": 0.9172206386315334,
+          "t_stat": 5.168211217064917
+        }
+      }
+    },
+    "B=2": {
+      "oed_vs_lhs": {
+        "cluster_robust_G30": {
+          "achieved_power_at_clusters": 0.9652838986266976,
+          "cluster_bootstrap_ci_high": 0.4819958909702065,
+          "cluster_bootstrap_ci_low": 0.16163066951983415,
+          "cluster_se_diff": 0.08201662063633622,
+          "cluster_std_diff": 0.44922353212865057,
+          "clusters_required_power_80": 18.0,
+          "cohens_d_cluster": 0.7048872944051335,
+          "df": 29.0,
+          "mean_diff": 0.3166519601452821,
+          "n_clusters": 30.0,
+          "n_total_trials": 180.0,
+          "p_value_two_sided": 0.0005830039423748041,
+          "t_stat": 3.860826716444767
+        },
+        "naive_trial_level_n180": {
+          "achieved_power_at_n": 0.9892442706220318,
+          "bootstrap_ci_high": 0.4655750794128134,
+          "bootstrap_ci_low": 0.17602470462863237,
+          "cohens_d": 0.31743587644810806,
+          "df": 179.0,
+          "mean_diff": 0.3166519601452821,
+          "n_paired": 180.0,
+          "n_required_power_80": 78.0,
+          "p_value_two_sided": 3.3138027755569985e-05,
+          "se_diff": 0.07435153161388719,
+          "std_diff": 0.9975304735192585,
+          "t_stat": 4.2588491894111655
+        }
+      },
+      "oed_vs_passive_bayes": {
+        "cluster_robust_G30": {
+          "achieved_power_at_clusters": 1.0,
+          "cluster_bootstrap_ci_high": 0.8554080092979641,
+          "cluster_bootstrap_ci_low": 0.6524658532094655,
+          "cluster_se_diff": 0.053548657299337304,
+          "cluster_std_diff": 0.2932980752696071,
+          "clusters_required_power_80": 4.0,
+          "cohens_d_cluster": 2.589752105232862,
+          "df": 29.0,
+          "mean_diff": 0.7595693078902114,
+          "n_clusters": 30.0,
+          "n_total_trials": 180.0,
+          "p_value_two_sided": 1.4072115306431594e-14,
+          "t_stat": 14.184656463825313
+        },
+        "naive_trial_level_n180": {
+          "achieved_power_at_n": 1.0,
+          "bootstrap_ci_high": 0.8509804871858861,
+          "bootstrap_ci_low": 0.6417455999279942,
+          "cohens_d": 1.0713003341352643,
+          "df": 179.0,
+          "mean_diff": 0.7595693078902112,
+          "n_paired": 180.0,
+          "n_required_power_80": 7.0,
+          "p_value_two_sided": 1.2054251242201278e-31,
+          "se_diff": 0.05284694845278655,
+          "std_diff": 0.7090162148631484,
+          "t_stat": 14.373002228668136
+        }
+      },
+      "oed_vs_random": {
+        "cluster_robust_G30": {
+          "achieved_power_at_clusters": 0.9996538996783515,
+          "cluster_bootstrap_ci_high": 0.6208252946669394,
+          "cluster_bootstrap_ci_low": 0.29695975545378056,
+          "cluster_se_diff": 0.08370830770822407,
+          "cluster_std_diff": 0.458489283823779,
+          "clusters_required_power_80": 10.0,
+          "cohens_d_cluster": 0.992816417298734,
+          "df": 29.0,
+          "mean_diff": 0.4551956881357867,
+          "n_clusters": 30.0,
+          "n_total_trials": 180.0,
+          "p_value_two_sided": 7.5159316641756645e-06,
+          "t_stat": 5.437879472159789
+        },
+        "naive_trial_level_n180": {
+          "achieved_power_at_n": 0.9997180375427065,
+          "bootstrap_ci_high": 0.619121798051905,
+          "bootstrap_ci_low": 0.2940020773775794,
+          "cohens_d": 0.40311541227056086,
+          "df": 179.0,
+          "mean_diff": 0.45519568813578665,
+          "n_paired": 180.0,
+          "n_required_power_80": 49.0,
+          "p_value_two_sided": 2.0157280675576908e-07,
+          "se_diff": 0.0841651853500505,
+          "std_diff": 1.1291944546894943,
+          "t_stat": 5.408360787688962
+        }
+      }
+    },
+    "B=4": {
+      "oed_vs_lhs": {
+        "cluster_robust_G30": {
+          "achieved_power_at_clusters": 0.9970854432775812,
+          "cluster_bootstrap_ci_high": 0.29736774028013074,
+          "cluster_bootstrap_ci_low": 0.13277810852313898,
+          "cluster_se_diff": 0.04414576288488268,
+          "cluster_std_diff": 0.24179630150324583,
+          "clusters_required_power_80": 13.0,
+          "cohens_d_cluster": 0.876807410310289,
+          "df": 29.0,
+          "mean_diff": 0.21200878894366681,
+          "n_clusters": 30.0,
+          "n_total_trials": 180.0,
+          "p_value_two_sided": 4.391519681701333e-05,
+          "t_stat": 4.802471972146331
+        },
+        "naive_trial_level_n180": {
+          "achieved_power_at_n": 0.9691203771671659,
+          "bootstrap_ci_high": 0.3234343202591414,
+          "bootstrap_ci_low": 0.10654650100165824,
+          "cohens_d": 0.28532110030416086,
+          "df": 179.0,
+          "mean_diff": 0.21200878894366693,
+          "n_paired": 180.0,
+          "n_required_power_80": 97.0,
+          "p_value_two_sided": 0.0001784409074193464,
+          "se_diff": 0.0553839239836657,
+          "std_diff": 0.7430533133289448,
+          "t_stat": 3.827984254170838
+        }
+      },
+      "oed_vs_passive_bayes": {
+        "cluster_robust_G30": {
+          "achieved_power_at_clusters": 1.0,
+          "cluster_bootstrap_ci_high": 0.95847996216085,
+          "cluster_bootstrap_ci_low": 0.8178249008628244,
+          "cluster_se_diff": 0.03606077740554721,
+          "cluster_std_diff": 0.19751301226190826,
+          "clusters_required_power_80": 3.0,
+          "cohens_d_cluster": 4.52633541483052,
+          "df": 29.0,
+          "mean_diff": 0.8940101422909301,
+          "n_clusters": 30.0,
+          "n_total_trials": 180.0,
+          "p_value_two_sided": 4.527745158696999e-21,
+          "t_stat": 24.791760095371796
+        },
+        "naive_trial_level_n180": {
+          "achieved_power_at_n": 1.0,
+          "bootstrap_ci_high": 0.9576320734944839,
+          "bootstrap_ci_low": 0.8258469831501032,
+          "cohens_d": 1.9263780982933043,
+          "df": 179.0,
+          "mean_diff": 0.8940101422909292,
+          "n_paired": 180.0,
+          "n_required_power_80": 3.0,
+          "p_value_two_sided": 2.582723039030306e-62,
+          "se_diff": 0.03459112297334694,
+          "std_diff": 0.4640886143187504,
+          "t_stat": 25.845074268903602
+        }
+      },
+      "oed_vs_random": {
+        "cluster_robust_G30": {
+          "achieved_power_at_clusters": 0.9818603977952676,
+          "cluster_bootstrap_ci_high": 0.4419715048067912,
+          "cluster_bootstrap_ci_low": 0.16299882657168752,
+          "cluster_se_diff": 0.0721426475686885,
+          "cluster_std_diff": 0.3951415543151592,
+          "clusters_required_power_80": 16.0,
+          "cohens_d_cluster": 0.7556770902984425,
+          "df": 29.0,
+          "mean_diff": 0.29859942002088347,
+          "n_clusters": 30.0,
+          "n_total_trials": 180.0,
+          "p_value_two_sided": 0.0002739430046838319,
+          "t_stat": 4.139013885463252
+        },
+        "naive_trial_level_n180": {
+          "achieved_power_at_n": 0.9930079523245704,
+          "bootstrap_ci_high": 0.4382342142492431,
+          "bootstrap_ci_low": 0.16820788216591984,
+          "cohens_d": 0.3292711214918389,
+          "df": 179.0,
+          "mean_diff": 0.29859942002088363,
+          "n_paired": 180.0,
+          "n_required_power_80": 73.0,
+          "p_value_two_sided": 1.724235250421735e-05,
+          "se_diff": 0.06759258633468877,
+          "std_diff": 0.9068497069163247,
+          "t_stat": 4.417635664100063
+        }
+      }
+    }
+  },
+  "source_file": "results/phase1/phase1_runs.jsonl"
+}

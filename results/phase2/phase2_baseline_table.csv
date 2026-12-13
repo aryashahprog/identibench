@@ -1,0 +1,9 @@
+family,baseline,tier,identifiable_mech_acc,identifiable_mean_nsg,mean_eig_efficiency,combined_identifiability_mcc
+threshold_activation_f2,agnostic_random,realistic_agnostic,0.2667,0.1967,0.1102,0.1214
+threshold_activation_f2,agnostic_lhs,realistic_agnostic,0.2167,0.2037,0.0810,0.0417
+threshold_activation_f2,agnostic_qbc_oed,realistic_agnostic,0.9500,0.8265,1.0000,0.7586
+threshold_activation_f2,oracle_class_oed_f2,oracle_class,0.8000,0.4497,0.5902,0.6857
+feedback_vs_exogenous_f3,agnostic_random,realistic_agnostic,0.3000,-2.1813,0.5047,0.2752
+feedback_vs_exogenous_f3,agnostic_lhs,realistic_agnostic,0.2667,-2.1230,0.5031,0.3267
+feedback_vs_exogenous_f3,agnostic_qbc_oed,realistic_agnostic,0.5500,-0.9157,1.0000,0.5016
+feedback_vs_exogenous_f3,oracle_class_oed_f3,oracle_class,0.4833,-1.1898,1.0000,0.5389
