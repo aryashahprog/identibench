@@ -1,0 +1,25 @@
+{
+  "runs": [
+    {
+      "model": "GPT-6.2",
+      "tasks": 8,
+      "all_fields_exact_matches": 8,
+      "max_mse": 0.0,
+      "gate_passed": true,
+      "prompt_sha256": "2a248e1946e1150bdea2f0b95d7d1b340696d50528b3f3304045bd0b8f9c65a2",
+      "original_response_recovered": true,
+      "new_response_generated": false
+    },
+    {
+      "model": "Gemini-4-Neon",
+      "tasks": 8,
+      "all_fields_exact_matches": 8,
+      "max_mse": 0.0,
+      "gate_passed": true,
+      "prompt_sha256": "2a248e1946e1150bdea2f0b95d7d1b340696d50528b3f3304045bd0b8f9c65a2",
+      "original_response_recovered": true,
+      "new_response_generated": false
+    }
+  ],
+  "note": "Original raw captures and operator-only keys retained privately."
+}
