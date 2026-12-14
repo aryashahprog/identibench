@@ -6,6 +6,8 @@ Research on whether AI systems identify hidden causal mechanisms through observa
 
 The full Phase 3B evaluation accounts for all 72 scheduled sessions: **71 scored and one preserved, excluded model-identity failure**. The remaining 66 scheduled slots have been completed after the six-session pilot. See the [full-suite summary](research/PHASE3B_FULL_EVALUATION_SUMMARY.md), [aggregate results](results/phase3b/public/full_evaluation_summary.json), [CSV](results/phase3b/public/full_evaluation_aggregates.csv) and [independent verification](results/phase3b/public/full_evaluation_verification.json). The benchmark remains frozen. Casewise private records and raw responses are not included in the public tree.
 
+Neon’s [independent audit report](research/PHASE3B_INDEPENDENT_AUDIT_REPORT.md) is preserved as supplied, with [publication scope and statistical notes](research/PHASE3B_AUDIT_PUBLICATION_NOTES.md) and three supporting figures.
+
 ### Initial six-session pilot
 
 The six-session Phase 3B pilot on `case_6218af` is complete. Both evaluated configurations abstained in passive-only mode. GPT-6.2 committed in both experimental conditions and was classified as falsely certain on this non-identifiable case. Gemini 4 Neon abstained in all three conditions. One case is not a model ranking.
