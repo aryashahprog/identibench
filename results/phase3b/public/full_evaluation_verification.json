@@ -1,0 +1,19 @@
+{
+  "scheduled_slots": 72,
+  "scored_sessions": 71,
+  "excluded_configuration_failures": 1,
+  "telemetry_replay_verified": true,
+  "frames": 4452,
+  "interventions": 192,
+  "scores_recomputed_exactly": true,
+  "original_python_files_unchanged": 26,
+  "frozen_protocol_sha256": "72ad1b05497791cd7cd4ef906edca14e03f14763badcef222e1ab1e3e3daa461",
+  "frozen_operator_sha256": "17c86bb8f442c176999d12c58ee2601b8f220fe8172a9e01858e8e957a55c3b4",
+  "original_stage0_gates": {
+    "GPT-6.2": "8/8; MSE 0",
+    "Gemini-4-Neon": "8/8; MSE 0"
+  },
+  "private_raw_records_published": false,
+  "model_retries": 0,
+  "extra_usage_enabled": false
+}

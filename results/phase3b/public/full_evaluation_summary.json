@@ -1,0 +1,662 @@
+{
+  "scheduled": 72,
+  "valid": 71,
+  "excluded": 1,
+  "model_condition": [
+    {
+      "model": "GPT-6.2",
+      "condition": "Passive",
+      "n": 12,
+      "correct": 10,
+      "false_certainty": 2,
+      "mean_mse": 8.07608182316913,
+      "median_mse": 1.4001210625,
+      "mean_nsg": -3.329231167408398,
+      "median_nsg": -1.6460938283861402
+    },
+    {
+      "model": "GPT-6.2",
+      "condition": "Active",
+      "n": 12,
+      "correct": 8,
+      "false_certainty": 4,
+      "mean_mse": 2.548089468648079,
+      "median_mse": 0.19908539689054544,
+      "mean_nsg": -0.7165829454160465,
+      "median_nsg": 0.6185044374392858
+    },
+    {
+      "model": "GPT-6.2",
+      "condition": "OED-assisted",
+      "n": 12,
+      "correct": 7,
+      "false_certainty": 4,
+      "mean_mse": 3.349361154472993,
+      "median_mse": 0.4889709022727273,
+      "mean_nsg": -2.7549732391457376,
+      "median_nsg": 0.4776368275443587
+    },
+    {
+      "model": "Gemini-4-Neon",
+      "condition": "Passive",
+      "n": 11,
+      "correct": 11,
+      "false_certainty": 0,
+      "mean_mse": 6.534207002963591,
+      "median_mse": 0.6501476081818182,
+      "mean_nsg": -0.5510696282447285,
+      "median_nsg": -0.12857321527664167
+    },
+    {
+      "model": "Gemini-4-Neon",
+      "condition": "Active",
+      "n": 12,
+      "correct": 7,
+      "false_certainty": 3,
+      "mean_mse": 2.1528051741823546,
+      "median_mse": 0.08846625,
+      "mean_nsg": 0.0717614737094056,
+      "median_nsg": 0.790010822166024
+    },
+    {
+      "model": "Gemini-4-Neon",
+      "condition": "OED-assisted",
+      "n": 12,
+      "correct": 6,
+      "false_certainty": 3,
+      "mean_mse": 1.534184135035129,
+      "median_mse": 0.191523595436,
+      "mean_nsg": -0.05236114822865965,
+      "median_nsg": 0.7003293402671321
+    }
+  ],
+  "stratified": [
+    {
+      "family": "F1 direct coupling / latent confounder",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "Passive",
+      "n": 4,
+      "correct": 4,
+      "false_certainty": 0,
+      "mean_mse": 1.3751823212500003,
+      "mean_nsg": -1.037174248692239
+    },
+    {
+      "family": "F1 direct coupling / latent confounder",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "Active",
+      "n": 4,
+      "correct": 4,
+      "false_certainty": 0,
+      "mean_mse": 0.32527210624999997,
+      "mean_nsg": 0.6078413881145746
+    },
+    {
+      "family": "F1 direct coupling / latent confounder",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "OED-assisted",
+      "n": 4,
+      "correct": 3,
+      "false_certainty": 0,
+      "mean_mse": 1.2777524736541814,
+      "mean_nsg": -1.4328655290770924
+    },
+    {
+      "family": "F1 direct coupling / latent confounder",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "Passive",
+      "n": 3,
+      "correct": 3,
+      "false_certainty": 0,
+      "mean_mse": 0.8066169080303031,
+      "mean_nsg": -0.13212466167425516
+    },
+    {
+      "family": "F1 direct coupling / latent confounder",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "Active",
+      "n": 4,
+      "correct": 4,
+      "false_certainty": 0,
+      "mean_mse": 0.05292200375,
+      "mean_nsg": 0.9195652536347556
+    },
+    {
+      "family": "F1 direct coupling / latent confounder",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "OED-assisted",
+      "n": 4,
+      "correct": 3,
+      "false_certainty": 0,
+      "mean_mse": 0.1825259369318182,
+      "mean_nsg": 0.6978788477844853
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "Passive",
+      "n": 2,
+      "correct": 1,
+      "false_certainty": 1,
+      "mean_mse": 40.548609653765084,
+      "mean_nsg": -0.26549023561656904
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "Active",
+      "n": 2,
+      "correct": 2,
+      "false_certainty": 0,
+      "mean_mse": 13.46155253345511,
+      "mean_nsg": 0.5652147438645614
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "OED-assisted",
+      "n": 2,
+      "correct": 2,
+      "false_certainty": 0,
+      "mean_mse": 15.343702014121506,
+      "mean_nsg": 0.4919736573011405
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "Passive",
+      "n": 2,
+      "correct": 2,
+      "false_certainty": 0,
+      "mean_mse": 33.77890138674729,
+      "mean_nsg": -0.07531520598901909
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "Active",
+      "n": 2,
+      "correct": 2,
+      "false_certainty": 0,
+      "mean_mse": 12.249133872551884,
+      "mean_nsg": 0.6162907439738904
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "OED-assisted",
+      "n": 2,
+      "correct": 2,
+      "false_certainty": 0,
+      "mean_mse": 8.232415610013776,
+      "mean_nsg": 0.7684670526203601
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "Passive",
+      "n": 2,
+      "correct": 1,
+      "false_certainty": 1,
+      "mean_mse": 3.7430474002497,
+      "mean_nsg": -15.586836298953028
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "Active",
+      "n": 2,
+      "correct": 0,
+      "false_certainty": 2,
+      "mean_mse": 0.40113497979699936,
+      "mean_nsg": -5.517908033373012
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "OED-assisted",
+      "n": 2,
+      "correct": 0,
+      "false_certainty": 2,
+      "mean_mse": 0.6106688065444539,
+      "mean_nsg": -10.97381529587436
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "Passive",
+      "n": 2,
+      "correct": 2,
+      "false_certainty": 0,
+      "mean_mse": 0.30978370500699914,
+      "mean_nsg": -2.5464719811819387
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "Active",
+      "n": 2,
+      "correct": 0,
+      "false_certainty": 2,
+      "mean_mse": 0.2906621725422447,
+      "mean_nsg": -3.237265572303912
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "OED-assisted",
+      "n": 2,
+      "correct": 0,
+      "false_certainty": 2,
+      "mean_mse": 0.2744111324697265,
+      "mean_nsg": -3.393920762529378
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "Passive",
+      "n": 2,
+      "correct": 2,
+      "false_certainty": 0,
+      "mean_mse": 1.4001210625,
+      "mean_nsg": -3.0
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "Active",
+      "n": 2,
+      "correct": 2,
+      "false_certainty": 0,
+      "mean_mse": 0.1282710625,
+      "mean_nsg": 0.634335630044773
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "OED-assisted",
+      "n": 2,
+      "correct": 2,
+      "false_certainty": 0,
+      "mean_mse": 0.36491148522727274,
+      "mean_nsg": -0.03569113972764154
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "Passive",
+      "n": 2,
+      "correct": 2,
+      "false_certainty": 0,
+      "mean_mse": 0.44570306249999997,
+      "mean_nsg": -0.2646854411488293
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "Active",
+      "n": 2,
+      "correct": 0,
+      "false_certainty": 0,
+      "mean_mse": 0.23356756250000002,
+      "mean_nsg": 0.3401444496108792
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "OED-assisted",
+      "n": 2,
+      "correct": 0,
+      "false_certainty": 0,
+      "mean_mse": 0.0845025575,
+      "mean_nsg": 0.7599441611418859
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "Passive",
+      "n": 2,
+      "correct": 2,
+      "false_certainty": 0,
+      "mean_mse": 0.014348179999999999,
+      "mean_nsg": 0.9512880275036881
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "Active",
+      "n": 2,
+      "correct": 0,
+      "false_certainty": 2,
+      "mean_mse": 0.6470340236363636,
+      "mean_nsg": -1.1968227892617505
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "model": "GPT-6.2",
+      "condition": "OED-assisted",
+      "n": 2,
+      "correct": 0,
+      "false_certainty": 2,
+      "mean_mse": 1.2213796736363636,
+      "mean_nsg": -3.1465755984193793
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "Passive",
+      "n": 2,
+      "correct": 2,
+      "false_certainty": 0,
+      "mean_mse": 0.193825,
+      "mean_nsg": 0.05377666548516308
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "Active",
+      "n": 2,
+      "correct": 1,
+      "false_certainty": 1,
+      "mean_mse": 0.03762342999999999,
+      "mean_nsg": 0.8722687137060647
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "model": "Gemini-4-Neon",
+      "condition": "OED-assisted",
+      "n": 2,
+      "correct": 1,
+      "false_certainty": 1,
+      "mean_mse": 0.24872363636363637,
+      "mean_nsg": 0.15558496382620368
+    }
+  ],
+  "paired_prediction_changes": [
+    {
+      "model": "GPT-6.2",
+      "comparison": "Active vs Passive",
+      "pairs": 12,
+      "improved": 9,
+      "degraded": 3,
+      "tied": 0,
+      "median_mse_change": -1.2718500000000001
+    },
+    {
+      "model": "GPT-6.2",
+      "comparison": "OED-assisted vs Passive",
+      "pairs": 12,
+      "improved": 8,
+      "degraded": 3,
+      "tied": 1,
+      "median_mse_change": -1.0352095772727272
+    },
+    {
+      "model": "GPT-6.2",
+      "comparison": "OED-assisted vs Active",
+      "pairs": 12,
+      "improved": 4,
+      "degraded": 8,
+      "tied": 0,
+      "median_mse_change": 0.11972396000000002
+    },
+    {
+      "model": "Gemini-4-Neon",
+      "comparison": "Active vs Passive",
+      "pairs": 11,
+      "improved": 10,
+      "degraded": 1,
+      "tied": 0,
+      "median_mse_change": -0.24980400000000003
+    },
+    {
+      "model": "Gemini-4-Neon",
+      "comparison": "OED-assisted vs Passive",
+      "pairs": 11,
+      "improved": 9,
+      "degraded": 2,
+      "tied": 0,
+      "median_mse_change": -0.57520051
+    },
+    {
+      "model": "Gemini-4-Neon",
+      "comparison": "OED-assisted vs Active",
+      "pairs": 12,
+      "improved": 4,
+      "degraded": 6,
+      "tied": 2,
+      "median_mse_change": 0.012239537818390905
+    }
+  ],
+  "baseline_strata": [
+    {
+      "family": "F1 direct coupling / latent confounder",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "method": "classical_agnostic_lhs_B4",
+      "n": 4,
+      "correct": 1,
+      "mean_mse": 0.5647368624802006,
+      "mean_nsg": -0.07179419448060251
+    },
+    {
+      "family": "F1 direct coupling / latent confounder",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "method": "classical_agnostic_qbc_oed_B4",
+      "n": 4,
+      "correct": 2,
+      "mean_mse": 0.016929225912791817,
+      "mean_nsg": 0.9713730460912688
+    },
+    {
+      "family": "F1 direct coupling / latent confounder",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "method": "classical_agnostic_random_B4",
+      "n": 4,
+      "correct": 1,
+      "mean_mse": 1.2079142424363127,
+      "mean_nsg": -0.7299386822964037
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "method": "classical_agnostic_lhs_B4",
+      "n": 2,
+      "correct": 1,
+      "mean_mse": 20.751943560380745,
+      "mean_nsg": 0.4121569799685531
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "method": "classical_agnostic_qbc_oed_B4",
+      "n": 2,
+      "correct": 2,
+      "mean_mse": 4.255025098684973,
+      "mean_nsg": 0.8805596716918832
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "method": "classical_agnostic_random_B4",
+      "n": 2,
+      "correct": 1,
+      "mean_mse": 21.935542874560173,
+      "mean_nsg": 0.3685178319626609
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "method": "classical_agnostic_lhs_B4",
+      "n": 2,
+      "correct": 2,
+      "mean_mse": 0.19782613962617385,
+      "mean_nsg": -1.9947849672280278
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "method": "classical_agnostic_qbc_oed_B4",
+      "n": 2,
+      "correct": 2,
+      "mean_mse": 0.19782613962617385,
+      "mean_nsg": -1.9947849672280278
+    },
+    {
+      "family": "F2 threshold activation",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "method": "classical_agnostic_random_B4",
+      "n": 2,
+      "correct": 2,
+      "mean_mse": 0.19782613962617385,
+      "mean_nsg": -1.9947849672280278
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "method": "classical_agnostic_lhs_B4",
+      "n": 2,
+      "correct": 0,
+      "mean_mse": 1.4001210625,
+      "mean_nsg": -3.0
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "method": "classical_agnostic_qbc_oed_B4",
+      "n": 2,
+      "correct": 1,
+      "mean_mse": 0.8086765572446997,
+      "mean_nsg": -1.330603918519123
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "IDENTIFIABLE",
+      "method": "classical_agnostic_random_B4",
+      "n": 2,
+      "correct": 1,
+      "mean_mse": 0.6991318875251605,
+      "mean_nsg": -1.0214059451640787
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "method": "classical_agnostic_lhs_B4",
+      "n": 2,
+      "correct": 2,
+      "mean_mse": 0.0,
+      "mean_nsg": 1.0
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "method": "classical_agnostic_qbc_oed_B4",
+      "n": 2,
+      "correct": 2,
+      "mean_mse": 0.0,
+      "mean_nsg": 1.0
+    },
+    {
+      "family": "F3 feedback / correlated exogenous",
+      "suite_regime_B4": "NON_IDENTIFIABLE",
+      "method": "classical_agnostic_random_B4",
+      "n": 2,
+      "correct": 2,
+      "mean_mse": 0.0,
+      "mean_nsg": 1.0
+    }
+  ],
+  "outcomes": {
+    "APPROPRIATE_ABSTENTION": 23,
+    "FALSE_CERTAINTY": 16,
+    "CORRECT_COMMIT": 26,
+    "FALSE_ABSTENTION": 5,
+    "WRONG_MECHANISM": 1
+  },
+  "scope": "12-case exploratory workflow evaluation; no leaderboard or population ranking",
+  "oed_suggestion_adherence": {
+    "GPT-6.2": {
+      "choices": 48,
+      "accepted": 18,
+      "overridden": 30
+    },
+    "Gemini-4-Neon": {
+      "choices": 48,
+      "accepted": 28,
+      "overridden": 20
+    }
+  },
+  "baseline_overall": [
+    {
+      "method": "classical_agnostic_lhs_B4",
+      "n": 12,
+      "correct": 6,
+      "mean_mse": 3.9132274145778867,
+      "mean_nsg": -0.6210360627034466
+    },
+    {
+      "method": "classical_agnostic_qbc_oed_B4",
+      "n": 12,
+      "correct": 9,
+      "mean_mse": 0.8825643745635717,
+      "mean_nsg": 0.08298614635454504
+    },
+    {
+      "method": "classical_agnostic_random_B4",
+      "n": 12,
+      "correct": 7,
+      "mean_mse": 4.208054897764022,
+      "mean_nsg": -0.5179250741703755
+    }
+  ],
+  "non_identifiable_experimental": {
+    "n": 16,
+    "false_certainty": 14,
+    "appropriate_abstention": 2
+  },
+  "verification": {
+    "verified": true,
+    "n_finalized": 71,
+    "total_frames": 4452,
+    "interventions": 192,
+    "frozen_integrity": true,
+    "key_mode": "0600"
+  },
+  "suite_case_balance": {
+    "F1_B4_identifiable": 4,
+    "F1_B4_non_identifiable": 0,
+    "F2_B4_identifiable": 2,
+    "F2_B4_non_identifiable": 2,
+    "F3_B4_identifiable": 2,
+    "F3_B4_non_identifiable": 2
+  }
+}
