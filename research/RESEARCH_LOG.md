@@ -79,3 +79,8 @@ All 72 scheduled slots are accounted for: 71 scored under verified requested set
 Independent reconstruction verified all 4,452 telemetry frames and 192 interventions, every hypothesis note and every recomputed score. All 26 original Python source files and all frozen protocol/packet/vault hashes remain unchanged. Both original Stage 0 gates retain 8/8 exact matches with zero MSE. No paid APIs, coaching, selective model retries or benchmark changes were introduced.
 
 The [full-suite public summary](PHASE3B_FULL_EVALUATION_SUMMARY.md) reports results separately by family and suite identifiability regime, paired prediction changes, classical comparisons and methodological limits. Complete casewise tables, actual submissions, raw responses, configuration-failure evidence and private provenance remain in the writable operator project and are excluded from GitHub. No general model ranking is claimed.
+
+
+## 2026-12-13 — Neon independent audit archived
+
+Archived Neon’s supplied independent audit unchanged, together with its aggregate JSON and three SVG figures. Separate publication notes clarify public/private verification scope, pooled statistical assumptions, passive-session denominators and holdout-history limitations. This publication does not start further experiments or change the frozen benchmark. Private operator records remain excluded.
