@@ -70,3 +70,12 @@ Independently verified all six telemetry replays (376 frames), chronological ord
 Published research/PHASE3B_SIX_SESSION_RESULTS.md and sanitized completed-case data under results/phase3b/public/. The scientific report corrects earlier NSG reference wording: non-identifiable Family 3 scores use an alpha-based surrogate denominator, not measured passive-model error or optimal passive Bayes risk. All original scores and trajectories are preserved. No remaining sessions started.
 
 Private operator archives, raw session logs, browser provenance, answer keys and sealed vaults remain outside this public release. Earlier public answer-bearing files and source ZIP are removed from the current GitHub tree; prior Git history may still retain them. Do not treat published fixtures as a fresh hidden holdout.
+
+
+## 2026-12-13 — Remaining Phase 3B evaluation completed
+
+All 72 scheduled slots are accounted for: 71 scored under verified requested settings and one preserved, excluded Gemini passive model-identity failure during a quota event. It was not rerun or scored under the requested model name. Two experimental Gemini sessions resumed after the subscription window reset and two unsent experimental sessions started afterward; extra usage remained off.
+
+Independent reconstruction verified all 4,452 telemetry frames and 192 interventions, every hypothesis note and every recomputed score. All 26 original Python source files and all frozen protocol/packet/vault hashes remain unchanged. Both original Stage 0 gates retain 8/8 exact matches with zero MSE. No paid APIs, coaching, selective model retries or benchmark changes were introduced.
+
+The [full-suite public summary](PHASE3B_FULL_EVALUATION_SUMMARY.md) reports results separately by family and suite identifiability regime, paired prediction changes, classical comparisons and methodological limits. Complete casewise tables, actual submissions, raw responses, configuration-failure evidence and private provenance remain in the writable operator project and are excluded from GitHub. No general model ranking is claimed.
